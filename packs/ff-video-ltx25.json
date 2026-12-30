@@ -1,0 +1,2820 @@
+{
+  "schemaVersion": 1,
+  "id": "ff-video-ltx25",
+  "name": "Freefield Video & VFX (LTX-2.5)",
+  "version": "1.0.0",
+  "author": "Freefield / Magnavex",
+  "description": "Converted Freefield workflows for Freefield Video & VFX (LTX-2.5).",
+  "presets": [
+    {
+      "id": "asmr-host",
+      "name": "ASMR Host",
+      "description": "You hosting an ASMR studio with a big microphone and fairy lights.",
+      "template": "plain",
+      "enabled": true,
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/asmr-host.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "ASMR Host",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_value_1": {
+            "min": 2,
+            "max": 10,
+            "step": 1,
+            "default": 5,
+            "label": "Seconds"
+          },
+          "ff_aspect_ratio_2": {
+            "kind": "choice",
+            "options": [
+              {
+                "value": "16:9 (Widescreen)",
+                "label": "16:9 (Widescreen)"
+              },
+              {
+                "value": "9:16 (Portrait Widescreen)",
+                "label": "9:16 (Portrait Widescreen)"
+              },
+              {
+                "value": "1:1 (Square)",
+                "label": "1:1 (Square)"
+              },
+              {
+                "value": "4:3 (Standard)",
+                "label": "4:3 (Standard)"
+              },
+              {
+                "value": "3:4 (Portrait Standard)",
+                "label": "3:4 (Portrait Standard)"
+              },
+              {
+                "value": "21:9 (Ultrawide)",
+                "label": "21:9 (Ultrawide)"
+              }
+            ],
+            "default": "16:9 (Widescreen)",
+            "label": "Aspect ratio"
+          }
+        },
+        "ff_value_1": 5,
+        "ff_aspect_ratio_2": "16:9 (Widescreen)",
+        "reclaimVramBeforeSampling": true,
+        "reclaimVramBeforeDecode": true,
+        "requirements": {
+          "minVramGB": 24,
+          "recommendedVramGB": 32,
+          "sizeGB": 39.69
+        },
+        "extraModels": [
+          {
+            "dir": "latent_upscale_models",
+            "filename": "ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors"
+          },
+          {
+            "dir": "diffusion_models",
+            "filename": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-video-vae-conv-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-audio-vae-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors": 995778752,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": 21504034224,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": 1452269922,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": 364866540,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": 15372969374
+        },
+        "checksums": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors": "eb5a71fe4068ee87ccdb1c3aa635e547ca76bd2d30ae20ae889f2c325c0677e8",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": "c4279eeff115cbeaca494bd2183e7d768c38fe85a184dc6afbb7159157c44334",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": "685b06ee3d9b2039647698fc4ea33175112462fc374e2777312c907897dfce8d",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": "c52733d37f6a7fb7949c3dc0fb468c6cb2169e4d836983a73babb9f0d54837a5",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": "6ce688a0aa98a5fa36a9f1e6c3f42152a498cc2b53ee8c15674c64244f91487f"
+        }
+      }
+    },
+    {
+      "id": "asmr-product",
+      "name": "ASMR Product",
+      "description": "Your product in an ASMR clip: tapping, scratching, no music.",
+      "template": "plain",
+      "enabled": true,
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/asmr-product.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "ASMR Product",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_value_1": {
+            "min": 2,
+            "max": 10,
+            "step": 1,
+            "default": 5,
+            "label": "Seconds"
+          },
+          "ff_aspect_ratio_2": {
+            "kind": "choice",
+            "options": [
+              {
+                "value": "16:9 (Widescreen)",
+                "label": "16:9 (Widescreen)"
+              },
+              {
+                "value": "9:16 (Portrait Widescreen)",
+                "label": "9:16 (Portrait Widescreen)"
+              },
+              {
+                "value": "1:1 (Square)",
+                "label": "1:1 (Square)"
+              },
+              {
+                "value": "4:3 (Standard)",
+                "label": "4:3 (Standard)"
+              },
+              {
+                "value": "3:4 (Portrait Standard)",
+                "label": "3:4 (Portrait Standard)"
+              },
+              {
+                "value": "21:9 (Ultrawide)",
+                "label": "21:9 (Ultrawide)"
+              }
+            ],
+            "default": "16:9 (Widescreen)",
+            "label": "Aspect ratio"
+          }
+        },
+        "ff_value_1": 5,
+        "ff_aspect_ratio_2": "16:9 (Widescreen)",
+        "reclaimVramBeforeSampling": true,
+        "reclaimVramBeforeDecode": true,
+        "requirements": {
+          "minVramGB": 24,
+          "recommendedVramGB": 32,
+          "sizeGB": 39.69
+        },
+        "extraModels": [
+          {
+            "dir": "latent_upscale_models",
+            "filename": "ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors"
+          },
+          {
+            "dir": "diffusion_models",
+            "filename": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-video-vae-conv-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-audio-vae-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors": 995778752,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": 21504034224,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": 1452269922,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": 364866540,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": 15372969374
+        },
+        "checksums": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors": "eb5a71fe4068ee87ccdb1c3aa635e547ca76bd2d30ae20ae889f2c325c0677e8",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": "c4279eeff115cbeaca494bd2183e7d768c38fe85a184dc6afbb7159157c44334",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": "685b06ee3d9b2039647698fc4ea33175112462fc374e2777312c907897dfce8d",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": "c52733d37f6a7fb7949c3dc0fb468c6cb2169e4d836983a73babb9f0d54837a5",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": "6ce688a0aa98a5fa36a9f1e6c3f42152a498cc2b53ee8c15674c64244f91487f"
+        }
+      }
+    },
+    {
+      "id": "asmr-whisper",
+      "name": "ASMR Whisper",
+      "description": "You whispering and tapping in a classic ASMR clip.",
+      "template": "plain",
+      "enabled": true,
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/asmr-whisper.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "ASMR Whisper",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_value_1": {
+            "min": 2,
+            "max": 10,
+            "step": 1,
+            "default": 5,
+            "label": "Seconds"
+          },
+          "ff_aspect_ratio_2": {
+            "kind": "choice",
+            "options": [
+              {
+                "value": "16:9 (Widescreen)",
+                "label": "16:9 (Widescreen)"
+              },
+              {
+                "value": "9:16 (Portrait Widescreen)",
+                "label": "9:16 (Portrait Widescreen)"
+              },
+              {
+                "value": "1:1 (Square)",
+                "label": "1:1 (Square)"
+              },
+              {
+                "value": "4:3 (Standard)",
+                "label": "4:3 (Standard)"
+              },
+              {
+                "value": "3:4 (Portrait Standard)",
+                "label": "3:4 (Portrait Standard)"
+              },
+              {
+                "value": "21:9 (Ultrawide)",
+                "label": "21:9 (Ultrawide)"
+              }
+            ],
+            "default": "16:9 (Widescreen)",
+            "label": "Aspect ratio"
+          }
+        },
+        "ff_value_1": 5,
+        "ff_aspect_ratio_2": "16:9 (Widescreen)",
+        "reclaimVramBeforeSampling": true,
+        "reclaimVramBeforeDecode": true,
+        "requirements": {
+          "minVramGB": 24,
+          "recommendedVramGB": 32,
+          "sizeGB": 39.69
+        },
+        "extraModels": [
+          {
+            "dir": "latent_upscale_models",
+            "filename": "ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors"
+          },
+          {
+            "dir": "diffusion_models",
+            "filename": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-video-vae-conv-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-audio-vae-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors": 995778752,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": 21504034224,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": 1452269922,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": 364866540,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": 15372969374
+        },
+        "checksums": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors": "eb5a71fe4068ee87ccdb1c3aa635e547ca76bd2d30ae20ae889f2c325c0677e8",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": "c4279eeff115cbeaca494bd2183e7d768c38fe85a184dc6afbb7159157c44334",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": "685b06ee3d9b2039647698fc4ea33175112462fc374e2777312c907897dfce8d",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": "c52733d37f6a7fb7949c3dc0fb468c6cb2169e4d836983a73babb9f0d54837a5",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": "6ce688a0aa98a5fa36a9f1e6c3f42152a498cc2b53ee8c15674c64244f91487f"
+        }
+      }
+    },
+    {
+      "id": "behind-the-scenes",
+      "name": "Behind the Scenes",
+      "description": "The camera pulls back from your photo to reveal the film set around it.",
+      "template": "plain",
+      "enabled": true,
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/behind-the-scenes.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Behind the Scenes",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_value_1": {
+            "min": 2,
+            "max": 10,
+            "step": 1,
+            "default": 5,
+            "label": "Seconds"
+          },
+          "ff_aspect_ratio_2": {
+            "kind": "choice",
+            "options": [
+              {
+                "value": "16:9 (Widescreen)",
+                "label": "16:9 (Widescreen)"
+              },
+              {
+                "value": "9:16 (Portrait Widescreen)",
+                "label": "9:16 (Portrait Widescreen)"
+              },
+              {
+                "value": "1:1 (Square)",
+                "label": "1:1 (Square)"
+              },
+              {
+                "value": "4:3 (Standard)",
+                "label": "4:3 (Standard)"
+              },
+              {
+                "value": "3:4 (Portrait Standard)",
+                "label": "3:4 (Portrait Standard)"
+              },
+              {
+                "value": "21:9 (Ultrawide)",
+                "label": "21:9 (Ultrawide)"
+              }
+            ],
+            "default": "16:9 (Widescreen)",
+            "label": "Aspect ratio"
+          }
+        },
+        "ff_value_1": 5,
+        "ff_aspect_ratio_2": "16:9 (Widescreen)",
+        "reclaimVramBeforeSampling": true,
+        "reclaimVramBeforeDecode": true,
+        "requirements": {
+          "minVramGB": 24,
+          "recommendedVramGB": 32,
+          "sizeGB": 39.69
+        },
+        "extraModels": [
+          {
+            "dir": "latent_upscale_models",
+            "filename": "ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors"
+          },
+          {
+            "dir": "diffusion_models",
+            "filename": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-video-vae-conv-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-audio-vae-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors": 995778752,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": 21504034224,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": 1452269922,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": 364866540,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": 15372969374
+        },
+        "checksums": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors": "eb5a71fe4068ee87ccdb1c3aa635e547ca76bd2d30ae20ae889f2c325c0677e8",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": "c4279eeff115cbeaca494bd2183e7d768c38fe85a184dc6afbb7159157c44334",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": "685b06ee3d9b2039647698fc4ea33175112462fc374e2777312c907897dfce8d",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": "c52733d37f6a7fb7949c3dc0fb468c6cb2169e4d836983a73babb9f0d54837a5",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": "6ce688a0aa98a5fa36a9f1e6c3f42152a498cc2b53ee8c15674c64244f91487f"
+        }
+      }
+    },
+    {
+      "id": "camera-copy",
+      "name": "Camera Copy",
+      "description": "Copies the camera move of any reference clip onto your image: push-ins, pans, orbits, cranes.",
+      "template": "plain",
+      "enabled": true,
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/camera-copy.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Camera Copy",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "acceptsReferenceVideos": {
+          "min": 1,
+          "max": 1,
+          "soundtrack": false
+        },
+        "controls": {
+          "ff_strength_1": {
+            "min": 0.3,
+            "max": 1,
+            "step": 0.05,
+            "default": 0.6,
+            "label": "Stick to your image"
+          },
+          "ff_strength_model_2": {
+            "min": 0.5,
+            "max": 1.3,
+            "step": 0.05,
+            "default": 1,
+            "label": "Follow the reference move"
+          },
+          "ff_resize_type_shorter_size_3": {
+            "min": 512,
+            "max": 720,
+            "step": 1,
+            "default": 544,
+            "label": "Resolution (short side)"
+          }
+        },
+        "ff_strength_1": 0.6,
+        "ff_strength_model_2": 1,
+        "ff_resize_type_shorter_size_3": 544,
+        "reclaimVramBeforeSampling": true,
+        "reclaimVramBeforeDecode": true,
+        "requirements": {
+          "minVramGB": 24,
+          "recommendedVramGB": 32,
+          "sizeGB": 39.35
+        },
+        "extraModels": [
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-audio-vae-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-video-vae-conv-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors"
+          },
+          {
+            "dir": "diffusion_models",
+            "filename": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors"
+          },
+          {
+            "dir": "loras",
+            "filename": "LTX2.3-22B_IC-LoRA-Cameraman_v2_14000.safetensors",
+            "url": "https://huggingface.co/Cseti/LTX2.3-22B_IC-LoRA-Cameraman_v2/resolve/be4246ceb05c90acafca9a67930c35b0445acb81/LTX2.3-22B_IC-LoRA-Cameraman_v2_14000.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": 364866540,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": 1452269922,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": 21504034224,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": 15372969374,
+          "https://huggingface.co/Cseti/LTX2.3-22B_IC-LoRA-Cameraman_v2/resolve/be4246ceb05c90acafca9a67930c35b0445acb81/LTX2.3-22B_IC-LoRA-Cameraman_v2_14000.safetensors": 654443424
+        },
+        "checksums": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": "c52733d37f6a7fb7949c3dc0fb468c6cb2169e4d836983a73babb9f0d54837a5",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": "685b06ee3d9b2039647698fc4ea33175112462fc374e2777312c907897dfce8d",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": "c4279eeff115cbeaca494bd2183e7d768c38fe85a184dc6afbb7159157c44334",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": "6ce688a0aa98a5fa36a9f1e6c3f42152a498cc2b53ee8c15674c64244f91487f",
+          "https://huggingface.co/Cseti/LTX2.3-22B_IC-LoRA-Cameraman_v2/resolve/be4246ceb05c90acafca9a67930c35b0445acb81/LTX2.3-22B_IC-LoRA-Cameraman_v2_14000.safetensors": "4e3bf4284158620cfb0874bd6774f5cc6fc8fc5b9a5474892efb2e31f696bacc"
+        }
+      }
+    },
+    {
+      "id": "chameleon",
+      "name": "Chameleon",
+      "description": "A chameleon in your product's colors appears on it; the product stays as it is.",
+      "template": "plain",
+      "enabled": true,
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/chameleon.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Chameleon",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_text_1": {
+            "kind": "text",
+            "multiline": true,
+            "default": "Add a chameleon perched on top of this exact product. The chameleon is bright white with bold red patches on its head, back and tail, the same colors as the product, so it blends into it. The product itself unchanged, same background, macro product photo.",
+            "label": "Extra direction"
+          },
+          "ff_value_2": {
+            "min": 720,
+            "max": 1280,
+            "step": 1,
+            "default": 1280,
+            "label": "Format"
+          },
+          "ff_value_3": {
+            "min": 720,
+            "max": 1280,
+            "step": 1,
+            "default": 720,
+            "label": "Format"
+          },
+          "ff_value_4": {
+            "min": 2,
+            "max": 6,
+            "step": 1,
+            "default": 5,
+            "label": "Seconds"
+          },
+          "ff_strength_model_5": {
+            "min": 0,
+            "max": 1.5,
+            "step": 0.05,
+            "default": 1,
+            "label": "Transition strength"
+          }
+        },
+        "ff_text_1": "Add a chameleon perched on top of this exact product. The chameleon is bright white with bold red patches on its head, back and tail, the same colors as the product, so it blends into it. The product itself unchanged, same background, macro product photo.",
+        "ff_value_2": 1280,
+        "ff_value_3": 720,
+        "ff_value_4": 5,
+        "ff_strength_model_5": 1,
+        "reclaimVramBeforeSampling": true,
+        "reclaimVramBeforeDecode": true,
+        "requirements": {
+          "minVramGB": 24,
+          "recommendedVramGB": 32,
+          "sizeGB": 50.11
+        },
+        "extraModels": [
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-audio-vae-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-video-vae-conv-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors"
+          },
+          {
+            "dir": "diffusion_models",
+            "filename": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors"
+          },
+          {
+            "dir": "loras",
+            "filename": "ltx2.3-transition.safetensors",
+            "url": "https://huggingface.co/joyfox/LTX-2.3-Transition-LORA/resolve/685118b10fdc2aea63b47bbc6c395fe8c602db53/ltx2.3-transition.safetensors"
+          },
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": 364866540,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": 15372969374,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": 1452269922,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": 21504034224,
+          "https://huggingface.co/joyfox/LTX-2.3-Transition-LORA/resolve/685118b10fdc2aea63b47bbc6c395fe8c602db53/ltx2.3-transition.safetensors": 390229424,
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": "c52733d37f6a7fb7949c3dc0fb468c6cb2169e4d836983a73babb9f0d54837a5",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": "6ce688a0aa98a5fa36a9f1e6c3f42152a498cc2b53ee8c15674c64244f91487f",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": "685b06ee3d9b2039647698fc4ea33175112462fc374e2777312c907897dfce8d",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": "c4279eeff115cbeaca494bd2183e7d768c38fe85a184dc6afbb7159157c44334",
+          "https://huggingface.co/joyfox/LTX-2.3-Transition-LORA/resolve/685118b10fdc2aea63b47bbc6c395fe8c602db53/ltx2.3-transition.safetensors": "ba420d6fefafced8e317e2d6ff951b312b52f534377d016b491877a00b830d33",
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "cinema-video",
+      "name": "Cinema Studio Video",
+      "description": "Cinema Studio in motion: the same film look as the still, then up to three camera moves, a tempo and sound, on LTX-2.5.",
+      "template": "plain",
+      "enabled": true,
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/cinema-video.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Cinema Studio Video",
+        "negativePrompt": "",
+        "controls": {
+          "ff_value_1": {
+            "kind": "text",
+            "multiline": true,
+            "default": "Egyptian royal in blue-and-gold headdress and high collar, white dress with golden embroidery and armbands, desert, robot soldiers in formation left and right. She walks steadily forward, head held level and gaze fixed ahead—no dipping or lowering of the head. The camera performs a single, smooth push-in only: starting in a wider shot of her, the robots, and the desert, it moves steadily forward until she is in a medium or medium-close frame, then holds. She stops, posture and head still upright, and says: “The old gods are silent. I am not.” Robot soldiers shift or march in place; sand and fabric move with the wind. No pull-back; the only camera move is the continuous push-in.",
+            "label": "Scene"
+          },
+          "ff_aspect_ratio_2": {
+            "kind": "choice",
+            "options": [
+              {
+                "value": "16:9 (Widescreen)",
+                "label": "16:9 (Widescreen)"
+              },
+              {
+                "value": "21:9 (Ultrawide)",
+                "label": "21:9 (Ultrawide)"
+              },
+              {
+                "value": "4:3 (Standard)",
+                "label": "4:3 (Standard)"
+              },
+              {
+                "value": "1:1 (Square)",
+                "label": "1:1 (Square)"
+              },
+              {
+                "value": "3:4 (Portrait Standard)",
+                "label": "3:4 (Portrait Standard)"
+              },
+              {
+                "value": "9:16 (Portrait Widescreen)",
+                "label": "9:16 (Portrait Widescreen)"
+              }
+            ],
+            "default": "16:9 (Widescreen)",
+            "label": "Aspect ratio"
+          },
+          "ff_width_3": {
+            "min": 768,
+            "max": 1536,
+            "step": 1,
+            "default": 1344,
+            "label": "Aspect ratio"
+          },
+          "ff_height_4": {
+            "min": 640,
+            "max": 1344,
+            "step": 1,
+            "default": 768,
+            "label": "Aspect ratio"
+          },
+          "ff_value_5": {
+            "min": 2,
+            "max": 10,
+            "step": 1,
+            "default": 5,
+            "label": "Seconds"
+          }
+        },
+        "ff_value_1": "Egyptian royal in blue-and-gold headdress and high collar, white dress with golden embroidery and armbands, desert, robot soldiers in formation left and right. She walks steadily forward, head held level and gaze fixed ahead—no dipping or lowering of the head. The camera performs a single, smooth push-in only: starting in a wider shot of her, the robots, and the desert, it moves steadily forward until she is in a medium or medium-close frame, then holds. She stops, posture and head still upright, and says: “The old gods are silent. I am not.” Robot soldiers shift or march in place; sand and fabric move with the wind. No pull-back; the only camera move is the continuous push-in.",
+        "ff_aspect_ratio_2": "16:9 (Widescreen)",
+        "ff_width_3": 1344,
+        "ff_height_4": 768,
+        "ff_value_5": 5,
+        "reclaimVramBeforeSampling": true,
+        "reclaimVramBeforeDecode": true,
+        "requirements": {
+          "minVramGB": 24,
+          "recommendedVramGB": 32,
+          "sizeGB": 50.71
+        },
+        "extraModels": [
+          {
+            "dir": "latent_upscale_models",
+            "filename": "ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors"
+          },
+          {
+            "dir": "diffusion_models",
+            "filename": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-video-vae-conv-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-audio-vae-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors"
+          },
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors": 995778752,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": 21504034224,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": 1452269922,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": 364866540,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": 15372969374,
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors": "eb5a71fe4068ee87ccdb1c3aa635e547ca76bd2d30ae20ae889f2c325c0677e8",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": "c4279eeff115cbeaca494bd2183e7d768c38fe85a184dc6afbb7159157c44334",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": "685b06ee3d9b2039647698fc4ea33175112462fc374e2777312c907897dfce8d",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": "c52733d37f6a7fb7949c3dc0fb468c6cb2169e4d836983a73babb9f0d54837a5",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": "6ce688a0aa98a5fa36a9f1e6c3f42152a498cc2b53ee8c15674c64244f91487f",
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "cloud-surf",
+      "name": "Cloud Surf",
+      "description": "You surfing across pink clouds at sunset, same face.",
+      "template": "plain",
+      "enabled": true,
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/cloud-surf.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Cloud Surf",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_value_1": {
+            "min": 720,
+            "max": 1280,
+            "step": 1,
+            "default": 1280,
+            "label": "Format"
+          },
+          "ff_value_2": {
+            "min": 720,
+            "max": 1280,
+            "step": 1,
+            "default": 720,
+            "label": "Format"
+          },
+          "ff_value_3": {
+            "min": 2,
+            "max": 6,
+            "step": 1,
+            "default": 5,
+            "label": "Seconds"
+          },
+          "ff_strength_model_4": {
+            "min": 0,
+            "max": 1.5,
+            "step": 0.05,
+            "default": 1,
+            "label": "Transition strength"
+          }
+        },
+        "ff_value_1": 1280,
+        "ff_value_2": 720,
+        "ff_value_3": 5,
+        "ff_strength_model_4": 1,
+        "reclaimVramBeforeSampling": true,
+        "reclaimVramBeforeDecode": true,
+        "requirements": {
+          "minVramGB": 24,
+          "recommendedVramGB": 32,
+          "sizeGB": 50.11
+        },
+        "extraModels": [
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-audio-vae-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-video-vae-conv-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors"
+          },
+          {
+            "dir": "diffusion_models",
+            "filename": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors"
+          },
+          {
+            "dir": "loras",
+            "filename": "ltx2.3-transition.safetensors",
+            "url": "https://huggingface.co/joyfox/LTX-2.3-Transition-LORA/resolve/685118b10fdc2aea63b47bbc6c395fe8c602db53/ltx2.3-transition.safetensors"
+          },
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": 364866540,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": 15372969374,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": 1452269922,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": 21504034224,
+          "https://huggingface.co/joyfox/LTX-2.3-Transition-LORA/resolve/685118b10fdc2aea63b47bbc6c395fe8c602db53/ltx2.3-transition.safetensors": 390229424,
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": "c52733d37f6a7fb7949c3dc0fb468c6cb2169e4d836983a73babb9f0d54837a5",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": "6ce688a0aa98a5fa36a9f1e6c3f42152a498cc2b53ee8c15674c64244f91487f",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": "685b06ee3d9b2039647698fc4ea33175112462fc374e2777312c907897dfce8d",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": "c4279eeff115cbeaca494bd2183e7d768c38fe85a184dc6afbb7159157c44334",
+          "https://huggingface.co/joyfox/LTX-2.3-Transition-LORA/resolve/685118b10fdc2aea63b47bbc6c395fe8c602db53/ltx2.3-transition.safetensors": "ba420d6fefafced8e317e2d6ff951b312b52f534377d016b491877a00b830d33",
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "idol",
+      "name": "Idol",
+      "description": "Your K-pop idol moment: spotlights, wind, confetti, a pose.",
+      "template": "plain",
+      "enabled": true,
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/idol.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Idol",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_value_1": {
+            "min": 2,
+            "max": 10,
+            "step": 1,
+            "default": 5,
+            "label": "Seconds"
+          },
+          "ff_aspect_ratio_2": {
+            "kind": "choice",
+            "options": [
+              {
+                "value": "16:9 (Widescreen)",
+                "label": "16:9 (Widescreen)"
+              },
+              {
+                "value": "9:16 (Portrait Widescreen)",
+                "label": "9:16 (Portrait Widescreen)"
+              },
+              {
+                "value": "1:1 (Square)",
+                "label": "1:1 (Square)"
+              },
+              {
+                "value": "4:3 (Standard)",
+                "label": "4:3 (Standard)"
+              },
+              {
+                "value": "3:4 (Portrait Standard)",
+                "label": "3:4 (Portrait Standard)"
+              },
+              {
+                "value": "21:9 (Ultrawide)",
+                "label": "21:9 (Ultrawide)"
+              }
+            ],
+            "default": "16:9 (Widescreen)",
+            "label": "Aspect ratio"
+          }
+        },
+        "ff_value_1": 5,
+        "ff_aspect_ratio_2": "16:9 (Widescreen)",
+        "reclaimVramBeforeSampling": true,
+        "reclaimVramBeforeDecode": true,
+        "requirements": {
+          "minVramGB": 24,
+          "recommendedVramGB": 32,
+          "sizeGB": 39.69
+        },
+        "extraModels": [
+          {
+            "dir": "latent_upscale_models",
+            "filename": "ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors"
+          },
+          {
+            "dir": "diffusion_models",
+            "filename": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-video-vae-conv-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-audio-vae-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors": 995778752,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": 21504034224,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": 1452269922,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": 364866540,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": 15372969374
+        },
+        "checksums": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors": "eb5a71fe4068ee87ccdb1c3aa635e547ca76bd2d30ae20ae889f2c325c0677e8",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": "c4279eeff115cbeaca494bd2183e7d768c38fe85a184dc6afbb7159157c44334",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": "685b06ee3d9b2039647698fc4ea33175112462fc374e2777312c907897dfce8d",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": "c52733d37f6a7fb7949c3dc0fb468c6cb2169e4d836983a73babb9f0d54837a5",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": "6ce688a0aa98a5fa36a9f1e6c3f42152a498cc2b53ee8c15674c64244f91487f"
+        }
+      }
+    },
+    {
+      "id": "kick-ad",
+      "name": "Kick Ad",
+      "description": "Plain grey boxes slide at your product and get knocked off screen while it stands still.",
+      "template": "plain",
+      "enabled": true,
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/kick-ad.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Kick Ad",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_value_1": {
+            "min": 2,
+            "max": 10,
+            "step": 1,
+            "default": 5,
+            "label": "Seconds"
+          },
+          "ff_aspect_ratio_2": {
+            "kind": "choice",
+            "options": [
+              {
+                "value": "16:9 (Widescreen)",
+                "label": "16:9 (Widescreen)"
+              },
+              {
+                "value": "9:16 (Portrait Widescreen)",
+                "label": "9:16 (Portrait Widescreen)"
+              },
+              {
+                "value": "1:1 (Square)",
+                "label": "1:1 (Square)"
+              },
+              {
+                "value": "4:3 (Standard)",
+                "label": "4:3 (Standard)"
+              },
+              {
+                "value": "3:4 (Portrait Standard)",
+                "label": "3:4 (Portrait Standard)"
+              },
+              {
+                "value": "21:9 (Ultrawide)",
+                "label": "21:9 (Ultrawide)"
+              }
+            ],
+            "default": "16:9 (Widescreen)",
+            "label": "Aspect ratio"
+          }
+        },
+        "ff_value_1": 5,
+        "ff_aspect_ratio_2": "16:9 (Widescreen)",
+        "reclaimVramBeforeSampling": true,
+        "reclaimVramBeforeDecode": true,
+        "requirements": {
+          "minVramGB": 24,
+          "recommendedVramGB": 32,
+          "sizeGB": 39.69
+        },
+        "extraModels": [
+          {
+            "dir": "latent_upscale_models",
+            "filename": "ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors"
+          },
+          {
+            "dir": "diffusion_models",
+            "filename": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-video-vae-conv-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-audio-vae-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors": 995778752,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": 21504034224,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": 1452269922,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": 364866540,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": 15372969374
+        },
+        "checksums": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors": "eb5a71fe4068ee87ccdb1c3aa635e547ca76bd2d30ae20ae889f2c325c0677e8",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": "c4279eeff115cbeaca494bd2183e7d768c38fe85a184dc6afbb7159157c44334",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": "685b06ee3d9b2039647698fc4ea33175112462fc374e2777312c907897dfce8d",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": "c52733d37f6a7fb7949c3dc0fb468c6cb2169e4d836983a73babb9f0d54837a5",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": "6ce688a0aa98a5fa36a9f1e6c3f42152a498cc2b53ee8c15674c64244f91487f"
+        }
+      }
+    },
+    {
+      "id": "magic-button",
+      "name": "Magic Button",
+      "description": "A glowing button turns the scene around your product magical.",
+      "template": "plain",
+      "enabled": true,
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/magic-button.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Magic Button",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_value_1": {
+            "min": 2,
+            "max": 10,
+            "step": 1,
+            "default": 5,
+            "label": "Seconds"
+          },
+          "ff_aspect_ratio_2": {
+            "kind": "choice",
+            "options": [
+              {
+                "value": "16:9 (Widescreen)",
+                "label": "16:9 (Widescreen)"
+              },
+              {
+                "value": "9:16 (Portrait Widescreen)",
+                "label": "9:16 (Portrait Widescreen)"
+              },
+              {
+                "value": "1:1 (Square)",
+                "label": "1:1 (Square)"
+              },
+              {
+                "value": "4:3 (Standard)",
+                "label": "4:3 (Standard)"
+              },
+              {
+                "value": "3:4 (Portrait Standard)",
+                "label": "3:4 (Portrait Standard)"
+              },
+              {
+                "value": "21:9 (Ultrawide)",
+                "label": "21:9 (Ultrawide)"
+              }
+            ],
+            "default": "16:9 (Widescreen)",
+            "label": "Aspect ratio"
+          }
+        },
+        "ff_value_1": 5,
+        "ff_aspect_ratio_2": "16:9 (Widescreen)",
+        "reclaimVramBeforeSampling": true,
+        "reclaimVramBeforeDecode": true,
+        "requirements": {
+          "minVramGB": 24,
+          "recommendedVramGB": 32,
+          "sizeGB": 39.69
+        },
+        "extraModels": [
+          {
+            "dir": "latent_upscale_models",
+            "filename": "ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors"
+          },
+          {
+            "dir": "diffusion_models",
+            "filename": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-video-vae-conv-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-audio-vae-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors": 995778752,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": 21504034224,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": 1452269922,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": 364866540,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": 15372969374
+        },
+        "checksums": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors": "eb5a71fe4068ee87ccdb1c3aa635e547ca76bd2d30ae20ae889f2c325c0677e8",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": "c4279eeff115cbeaca494bd2183e7d768c38fe85a184dc6afbb7159157c44334",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": "685b06ee3d9b2039647698fc4ea33175112462fc374e2777312c907897dfce8d",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": "c52733d37f6a7fb7949c3dc0fb468c6cb2169e4d836983a73babb9f0d54837a5",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": "6ce688a0aa98a5fa36a9f1e6c3f42152a498cc2b53ee8c15674c64244f91487f"
+        }
+      }
+    },
+    {
+      "id": "melting-doodle",
+      "name": "Melting Doodle",
+      "description": "Cartoon doodles appear over your photo and melt down the frame.",
+      "template": "plain",
+      "enabled": true,
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/melting-doodle.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Melting Doodle",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_value_1": {
+            "min": 2,
+            "max": 10,
+            "step": 1,
+            "default": 5,
+            "label": "Seconds"
+          },
+          "ff_aspect_ratio_2": {
+            "kind": "choice",
+            "options": [
+              {
+                "value": "16:9 (Widescreen)",
+                "label": "16:9 (Widescreen)"
+              },
+              {
+                "value": "9:16 (Portrait Widescreen)",
+                "label": "9:16 (Portrait Widescreen)"
+              },
+              {
+                "value": "1:1 (Square)",
+                "label": "1:1 (Square)"
+              },
+              {
+                "value": "4:3 (Standard)",
+                "label": "4:3 (Standard)"
+              },
+              {
+                "value": "3:4 (Portrait Standard)",
+                "label": "3:4 (Portrait Standard)"
+              },
+              {
+                "value": "21:9 (Ultrawide)",
+                "label": "21:9 (Ultrawide)"
+              }
+            ],
+            "default": "16:9 (Widescreen)",
+            "label": "Aspect ratio"
+          }
+        },
+        "ff_value_1": 5,
+        "ff_aspect_ratio_2": "16:9 (Widescreen)",
+        "reclaimVramBeforeSampling": true,
+        "reclaimVramBeforeDecode": true,
+        "requirements": {
+          "minVramGB": 24,
+          "recommendedVramGB": 32,
+          "sizeGB": 39.69
+        },
+        "extraModels": [
+          {
+            "dir": "latent_upscale_models",
+            "filename": "ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors"
+          },
+          {
+            "dir": "diffusion_models",
+            "filename": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-video-vae-conv-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-audio-vae-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors": 995778752,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": 21504034224,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": 1452269922,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": 364866540,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": 15372969374
+        },
+        "checksums": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors": "eb5a71fe4068ee87ccdb1c3aa635e547ca76bd2d30ae20ae889f2c325c0677e8",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": "c4279eeff115cbeaca494bd2183e7d768c38fe85a184dc6afbb7159157c44334",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": "685b06ee3d9b2039647698fc4ea33175112462fc374e2777312c907897dfce8d",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": "c52733d37f6a7fb7949c3dc0fb468c6cb2169e4d836983a73babb9f0d54837a5",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": "6ce688a0aa98a5fa36a9f1e6c3f42152a498cc2b53ee8c15674c64244f91487f"
+        }
+      }
+    },
+    {
+      "id": "mixed-media",
+      "name": "Mixed Media",
+      "description": "Restyles a clip in one of 16 looks: FLUX 3 Klein redraws the first frame in the look, and the clip's edges keep its structure (Union Control IC-LoRA).",
+      "template": "plain",
+      "enabled": true,
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/mixed-media.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Mixed Media",
+        "negativePrompt": "",
+        "acceptsReferenceVideos": {
+          "min": 1,
+          "max": 1,
+          "soundtrack": false
+        },
+        "controls": {
+          "ff_text_1": {
+            "kind": "text",
+            "multiline": true,
+            "default": "Redraw this exact photo in this look, keeping the composition, the people, their expressions and the place: Japanese anime style, cel shading, clean line art, vibrant flat colors. ",
+            "label": "Look"
+          },
+          "ff_resize_type_shorter_size_2": {
+            "min": 448,
+            "max": 720,
+            "step": 1,
+            "default": 544,
+            "label": "Resolution (short side)"
+          },
+          "ff_strength_model_3": {
+            "min": 0.4,
+            "max": 1,
+            "step": 0.05,
+            "default": 0.7,
+            "label": "Follow the clip"
+          }
+        },
+        "ff_text_1": "Redraw this exact photo in this look, keeping the composition, the people, their expressions and the place: Japanese anime style, cel shading, clean line art, vibrant flat colors. ",
+        "ff_resize_type_shorter_size_2": 544,
+        "ff_strength_model_3": 0.7,
+        "reclaimVramBeforeSampling": true,
+        "reclaimVramBeforeDecode": true,
+        "requirements": {
+          "minVramGB": 24,
+          "recommendedVramGB": 32,
+          "sizeGB": 51.37
+        },
+        "extraModels": [
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-audio-vae-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-video-vae-conv-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors"
+          },
+          {
+            "dir": "diffusion_models",
+            "filename": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors"
+          },
+          {
+            "dir": "latent_upscale_models",
+            "filename": "ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors"
+          },
+          {
+            "dir": "loras",
+            "filename": "ltx-2.3-22b-ic-lora-union-control-ref0.5.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.3-22b-IC-LoRA-Union-Control/resolve/20a580c8606c06a0988d40375a61309e0fe5893d/ltx-2.3-22b-ic-lora-union-control-ref0.5.safetensors"
+          },
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": 364866540,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": 1452269922,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": 21504034224,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors": 995778752,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": 15372969374,
+          "https://huggingface.co/Lightricks/LTX-2.3-22b-IC-LoRA-Union-Control/resolve/20a580c8606c06a0988d40375a61309e0fe5893d/ltx-2.3-22b-ic-lora-union-control-ref0.5.safetensors": 654465352,
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": "c52733d37f6a7fb7949c3dc0fb468c6cb2169e4d836983a73babb9f0d54837a5",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": "685b06ee3d9b2039647698fc4ea33175112462fc374e2777312c907897dfce8d",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": "c4279eeff115cbeaca494bd2183e7d768c38fe85a184dc6afbb7159157c44334",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors": "eb5a71fe4068ee87ccdb1c3aa635e547ca76bd2d30ae20ae889f2c325c0677e8",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": "6ce688a0aa98a5fa36a9f1e6c3f42152a498cc2b53ee8c15674c64244f91487f",
+          "https://huggingface.co/Lightricks/LTX-2.3-22b-IC-LoRA-Union-Control/resolve/20a580c8606c06a0988d40375a61309e0fe5893d/ltx-2.3-22b-ic-lora-union-control-ref0.5.safetensors": "a1b888a87f661d27f08b394ae559e8e1050be33900bcc36a5cdf659e48f88d18",
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "morph",
+      "name": "Transformations",
+      "description": "Fifteen transformations that keep the face: FLUX 3 Klein redraws the photo (statue, bride, cartoon, clones…) and LTX-2.5 morphs the photo into it.",
+      "template": "plain",
+      "enabled": true,
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/morph.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Transformations",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_value_1": {
+            "kind": "text",
+            "multiline": true,
+            "default": "",
+            "label": "Transformation"
+          },
+          "ff_value_2": {
+            "min": 720,
+            "max": 1280,
+            "step": 1,
+            "default": 1280,
+            "label": "Format"
+          },
+          "ff_value_3": {
+            "min": 720,
+            "max": 1280,
+            "step": 1,
+            "default": 720,
+            "label": "Format"
+          },
+          "ff_value_4": {
+            "min": 2,
+            "max": 6,
+            "step": 1,
+            "default": 5,
+            "label": "Seconds"
+          },
+          "ff_strength_model_5": {
+            "min": 0,
+            "max": 1.5,
+            "step": 0.05,
+            "default": 1,
+            "label": "Transition strength"
+          }
+        },
+        "ff_value_1": "",
+        "ff_value_2": 1280,
+        "ff_value_3": 720,
+        "ff_value_4": 5,
+        "ff_strength_model_5": 1,
+        "reclaimVramBeforeSampling": true,
+        "reclaimVramBeforeDecode": true,
+        "requirements": {
+          "minVramGB": 24,
+          "recommendedVramGB": 32,
+          "sizeGB": 50.11
+        },
+        "extraModels": [
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-audio-vae-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-video-vae-conv-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors"
+          },
+          {
+            "dir": "diffusion_models",
+            "filename": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors"
+          },
+          {
+            "dir": "loras",
+            "filename": "ltx2.3-transition.safetensors",
+            "url": "https://huggingface.co/joyfox/LTX-2.3-Transition-LORA/resolve/685118b10fdc2aea63b47bbc6c395fe8c602db53/ltx2.3-transition.safetensors"
+          },
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": 364866540,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": 15372969374,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": 1452269922,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": 21504034224,
+          "https://huggingface.co/joyfox/LTX-2.3-Transition-LORA/resolve/685118b10fdc2aea63b47bbc6c395fe8c602db53/ltx2.3-transition.safetensors": 390229424,
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": "c52733d37f6a7fb7949c3dc0fb468c6cb2169e4d836983a73babb9f0d54837a5",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": "6ce688a0aa98a5fa36a9f1e6c3f42152a498cc2b53ee8c15674c64244f91487f",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": "685b06ee3d9b2039647698fc4ea33175112462fc374e2777312c907897dfce8d",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": "c4279eeff115cbeaca494bd2183e7d768c38fe85a184dc6afbb7159157c44334",
+          "https://huggingface.co/joyfox/LTX-2.3-Transition-LORA/resolve/685118b10fdc2aea63b47bbc6c395fe8c602db53/ltx2.3-transition.safetensors": "ba420d6fefafced8e317e2d6ff951b312b52f534377d016b491877a00b830d33",
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "mukbang",
+      "name": "Mukbang",
+      "description": "You at a table full of food, eating for the camera.",
+      "template": "plain",
+      "enabled": true,
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/mukbang.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Mukbang",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_value_1": {
+            "min": 2,
+            "max": 10,
+            "step": 1,
+            "default": 5,
+            "label": "Seconds"
+          },
+          "ff_aspect_ratio_2": {
+            "kind": "choice",
+            "options": [
+              {
+                "value": "16:9 (Widescreen)",
+                "label": "16:9 (Widescreen)"
+              },
+              {
+                "value": "9:16 (Portrait Widescreen)",
+                "label": "9:16 (Portrait Widescreen)"
+              },
+              {
+                "value": "1:1 (Square)",
+                "label": "1:1 (Square)"
+              },
+              {
+                "value": "4:3 (Standard)",
+                "label": "4:3 (Standard)"
+              },
+              {
+                "value": "3:4 (Portrait Standard)",
+                "label": "3:4 (Portrait Standard)"
+              },
+              {
+                "value": "21:9 (Ultrawide)",
+                "label": "21:9 (Ultrawide)"
+              }
+            ],
+            "default": "16:9 (Widescreen)",
+            "label": "Aspect ratio"
+          }
+        },
+        "ff_value_1": 5,
+        "ff_aspect_ratio_2": "16:9 (Widescreen)",
+        "reclaimVramBeforeSampling": true,
+        "reclaimVramBeforeDecode": true,
+        "requirements": {
+          "minVramGB": 24,
+          "recommendedVramGB": 32,
+          "sizeGB": 39.69
+        },
+        "extraModels": [
+          {
+            "dir": "latent_upscale_models",
+            "filename": "ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors"
+          },
+          {
+            "dir": "diffusion_models",
+            "filename": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-video-vae-conv-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-audio-vae-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors": 995778752,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": 21504034224,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": 1452269922,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": 364866540,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": 15372969374
+        },
+        "checksums": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors": "eb5a71fe4068ee87ccdb1c3aa635e547ca76bd2d30ae20ae889f2c325c0677e8",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": "c4279eeff115cbeaca494bd2183e7d768c38fe85a184dc6afbb7159157c44334",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": "685b06ee3d9b2039647698fc4ea33175112462fc374e2777312c907897dfce8d",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": "c52733d37f6a7fb7949c3dc0fb468c6cb2169e4d836983a73babb9f0d54837a5",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": "6ce688a0aa98a5fa36a9f1e6c3f42152a498cc2b53ee8c15674c64244f91487f"
+        }
+      }
+    },
+    {
+      "id": "rap-video",
+      "name": "Rap Video",
+      "description": "A rap music video of you: low angle, stage lights, smoke, a beat.",
+      "template": "plain",
+      "enabled": true,
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/rap-video.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Rap Video",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_value_1": {
+            "min": 2,
+            "max": 10,
+            "step": 1,
+            "default": 5,
+            "label": "Seconds"
+          },
+          "ff_aspect_ratio_2": {
+            "kind": "choice",
+            "options": [
+              {
+                "value": "16:9 (Widescreen)",
+                "label": "16:9 (Widescreen)"
+              },
+              {
+                "value": "9:16 (Portrait Widescreen)",
+                "label": "9:16 (Portrait Widescreen)"
+              },
+              {
+                "value": "1:1 (Square)",
+                "label": "1:1 (Square)"
+              },
+              {
+                "value": "4:3 (Standard)",
+                "label": "4:3 (Standard)"
+              },
+              {
+                "value": "3:4 (Portrait Standard)",
+                "label": "3:4 (Portrait Standard)"
+              },
+              {
+                "value": "21:9 (Ultrawide)",
+                "label": "21:9 (Ultrawide)"
+              }
+            ],
+            "default": "16:9 (Widescreen)",
+            "label": "Aspect ratio"
+          }
+        },
+        "ff_value_1": 5,
+        "ff_aspect_ratio_2": "16:9 (Widescreen)",
+        "reclaimVramBeforeSampling": true,
+        "reclaimVramBeforeDecode": true,
+        "requirements": {
+          "minVramGB": 24,
+          "recommendedVramGB": 32,
+          "sizeGB": 39.69
+        },
+        "extraModels": [
+          {
+            "dir": "latent_upscale_models",
+            "filename": "ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors"
+          },
+          {
+            "dir": "diffusion_models",
+            "filename": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-video-vae-conv-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-audio-vae-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors": 995778752,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": 21504034224,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": 1452269922,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": 364866540,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": 15372969374
+        },
+        "checksums": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors": "eb5a71fe4068ee87ccdb1c3aa635e547ca76bd2d30ae20ae889f2c325c0677e8",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": "c4279eeff115cbeaca494bd2183e7d768c38fe85a184dc6afbb7159157c44334",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": "685b06ee3d9b2039647698fc4ea33175112462fc374e2777312c907897dfce8d",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": "c52733d37f6a7fb7949c3dc0fb468c6cb2169e4d836983a73babb9f0d54837a5",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": "6ce688a0aa98a5fa36a9f1e6c3f42152a498cc2b53ee8c15674c64244f91487f"
+        }
+      }
+    },
+    {
+      "id": "roller-coaster",
+      "name": "Roller Coaster",
+      "description": "You on a roller coaster: the photo turns into the ride, same face.",
+      "template": "plain",
+      "enabled": true,
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/roller-coaster.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Roller Coaster",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_value_1": {
+            "min": 720,
+            "max": 1280,
+            "step": 1,
+            "default": 1280,
+            "label": "Format"
+          },
+          "ff_value_2": {
+            "min": 720,
+            "max": 1280,
+            "step": 1,
+            "default": 720,
+            "label": "Format"
+          },
+          "ff_value_3": {
+            "min": 2,
+            "max": 6,
+            "step": 1,
+            "default": 5,
+            "label": "Seconds"
+          },
+          "ff_strength_model_4": {
+            "min": 0,
+            "max": 1.5,
+            "step": 0.05,
+            "default": 1,
+            "label": "Transition strength"
+          }
+        },
+        "ff_value_1": 1280,
+        "ff_value_2": 720,
+        "ff_value_3": 5,
+        "ff_strength_model_4": 1,
+        "reclaimVramBeforeSampling": true,
+        "reclaimVramBeforeDecode": true,
+        "requirements": {
+          "minVramGB": 24,
+          "recommendedVramGB": 32,
+          "sizeGB": 50.11
+        },
+        "extraModels": [
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-audio-vae-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-video-vae-conv-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors"
+          },
+          {
+            "dir": "diffusion_models",
+            "filename": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors"
+          },
+          {
+            "dir": "loras",
+            "filename": "ltx2.3-transition.safetensors",
+            "url": "https://huggingface.co/joyfox/LTX-2.3-Transition-LORA/resolve/685118b10fdc2aea63b47bbc6c395fe8c602db53/ltx2.3-transition.safetensors"
+          },
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": 364866540,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": 15372969374,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": 1452269922,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": 21504034224,
+          "https://huggingface.co/joyfox/LTX-2.3-Transition-LORA/resolve/685118b10fdc2aea63b47bbc6c395fe8c602db53/ltx2.3-transition.safetensors": 390229424,
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": "c52733d37f6a7fb7949c3dc0fb468c6cb2169e4d836983a73babb9f0d54837a5",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": "6ce688a0aa98a5fa36a9f1e6c3f42152a498cc2b53ee8c15674c64244f91487f",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": "685b06ee3d9b2039647698fc4ea33175112462fc374e2777312c907897dfce8d",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": "c4279eeff115cbeaca494bd2183e7d768c38fe85a184dc6afbb7159157c44334",
+          "https://huggingface.co/joyfox/LTX-2.3-Transition-LORA/resolve/685118b10fdc2aea63b47bbc6c395fe8c602db53/ltx2.3-transition.safetensors": "ba420d6fefafced8e317e2d6ff951b312b52f534377d016b491877a00b830d33",
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "speak",
+      "name": "Speak",
+      "description": "A photo says your line out loud: LTX-2.5 makes the voice, the lip sync and the motion in one pass, no TTS model needed.",
+      "template": "plain",
+      "enabled": true,
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/speak.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Speak",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_value_1": {
+            "min": 3,
+            "max": 10,
+            "step": 1,
+            "default": 5,
+            "label": "Seconds"
+          },
+          "ff_aspect_ratio_2": {
+            "kind": "choice",
+            "options": [
+              {
+                "value": "9:16 (Portrait Widescreen)",
+                "label": "9:16 (Portrait Widescreen)"
+              },
+              {
+                "value": "16:9 (Widescreen)",
+                "label": "16:9 (Widescreen)"
+              },
+              {
+                "value": "1:1 (Square)",
+                "label": "1:1 (Square)"
+              },
+              {
+                "value": "4:3 (Standard)",
+                "label": "4:3 (Standard)"
+              },
+              {
+                "value": "3:4 (Portrait Standard)",
+                "label": "3:4 (Portrait Standard)"
+              },
+              {
+                "value": "21:9 (Ultrawide)",
+                "label": "21:9 (Ultrawide)"
+              }
+            ],
+            "default": "16:9 (Widescreen)",
+            "label": "Aspect ratio"
+          }
+        },
+        "ff_value_1": 5,
+        "ff_aspect_ratio_2": "16:9 (Widescreen)",
+        "reclaimVramBeforeSampling": true,
+        "reclaimVramBeforeDecode": true,
+        "requirements": {
+          "minVramGB": 24,
+          "recommendedVramGB": 32,
+          "sizeGB": 39.69
+        },
+        "extraModels": [
+          {
+            "dir": "latent_upscale_models",
+            "filename": "ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors"
+          },
+          {
+            "dir": "diffusion_models",
+            "filename": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-video-vae-conv-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-audio-vae-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors": 995778752,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": 21504034224,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": 1452269922,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": 364866540,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": 15372969374
+        },
+        "checksums": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors": "eb5a71fe4068ee87ccdb1c3aa635e547ca76bd2d30ae20ae889f2c325c0677e8",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": "c4279eeff115cbeaca494bd2183e7d768c38fe85a184dc6afbb7159157c44334",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": "685b06ee3d9b2039647698fc4ea33175112462fc374e2777312c907897dfce8d",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": "c52733d37f6a7fb7949c3dc0fb468c6cb2169e4d836983a73babb9f0d54837a5",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": "6ce688a0aa98a5fa36a9f1e6c3f42152a498cc2b53ee8c15674c64244f91487f"
+        }
+      }
+    },
+    {
+      "id": "storm-creature",
+      "name": "Storm Creature",
+      "description": "A giant made of storm clouds and lightning rises behind your scene.",
+      "template": "plain",
+      "enabled": true,
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/storm-creature.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Storm Creature",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_value_1": {
+            "min": 2,
+            "max": 10,
+            "step": 1,
+            "default": 5,
+            "label": "Seconds"
+          },
+          "ff_aspect_ratio_2": {
+            "kind": "choice",
+            "options": [
+              {
+                "value": "16:9 (Widescreen)",
+                "label": "16:9 (Widescreen)"
+              },
+              {
+                "value": "9:16 (Portrait Widescreen)",
+                "label": "9:16 (Portrait Widescreen)"
+              },
+              {
+                "value": "1:1 (Square)",
+                "label": "1:1 (Square)"
+              },
+              {
+                "value": "4:3 (Standard)",
+                "label": "4:3 (Standard)"
+              },
+              {
+                "value": "3:4 (Portrait Standard)",
+                "label": "3:4 (Portrait Standard)"
+              },
+              {
+                "value": "21:9 (Ultrawide)",
+                "label": "21:9 (Ultrawide)"
+              }
+            ],
+            "default": "16:9 (Widescreen)",
+            "label": "Aspect ratio"
+          }
+        },
+        "ff_value_1": 5,
+        "ff_aspect_ratio_2": "16:9 (Widescreen)",
+        "reclaimVramBeforeSampling": true,
+        "reclaimVramBeforeDecode": true,
+        "requirements": {
+          "minVramGB": 24,
+          "recommendedVramGB": 32,
+          "sizeGB": 39.69
+        },
+        "extraModels": [
+          {
+            "dir": "latent_upscale_models",
+            "filename": "ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors"
+          },
+          {
+            "dir": "diffusion_models",
+            "filename": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-video-vae-conv-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-audio-vae-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors": 995778752,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": 21504034224,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": 1452269922,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": 364866540,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": 15372969374
+        },
+        "checksums": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors": "eb5a71fe4068ee87ccdb1c3aa635e547ca76bd2d30ae20ae889f2c325c0677e8",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": "c4279eeff115cbeaca494bd2183e7d768c38fe85a184dc6afbb7159157c44334",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": "685b06ee3d9b2039647698fc4ea33175112462fc374e2777312c907897dfce8d",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": "c52733d37f6a7fb7949c3dc0fb468c6cb2169e4d836983a73babb9f0d54837a5",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": "6ce688a0aa98a5fa36a9f1e6c3f42152a498cc2b53ee8c15674c64244f91487f"
+        }
+      }
+    },
+    {
+      "id": "talking",
+      "name": "Talking Avatar",
+      "description": "A portrait speaks or sings along to your audio, with LTX-2.5 audio-to-video in two stages.",
+      "template": "plain",
+      "enabled": true,
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/talking.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Talking Avatar",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "acceptsAudio": true,
+        "controls": {
+          "ff_value_1": {
+            "min": 0,
+            "max": 600,
+            "step": 1,
+            "default": 0,
+            "label": "Audio start (seconds)"
+          },
+          "ff_value_2": {
+            "min": 2,
+            "max": 10,
+            "step": 1,
+            "default": 5,
+            "label": "Seconds"
+          }
+        },
+        "ff_value_1": 0,
+        "ff_value_2": 5,
+        "reclaimVramBeforeSampling": true,
+        "reclaimVramBeforeDecode": true,
+        "requirements": {
+          "minVramGB": 24,
+          "recommendedVramGB": 32,
+          "sizeGB": 39.69
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-audio-vae-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-video-vae-conv-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors"
+          },
+          {
+            "dir": "latent_upscale_models",
+            "filename": "ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": 21504034224,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": 364866540,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": 1452269922,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": 15372969374,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors": 995778752
+        },
+        "checksums": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": "c4279eeff115cbeaca494bd2183e7d768c38fe85a184dc6afbb7159157c44334",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": "c52733d37f6a7fb7949c3dc0fb468c6cb2169e4d836983a73babb9f0d54837a5",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": "685b06ee3d9b2039647698fc4ea33175112462fc374e2777312c907897dfce8d",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": "6ce688a0aa98a5fa36a9f1e6c3f42152a498cc2b53ee8c15674c64244f91487f",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors": "eb5a71fe4068ee87ccdb1c3aa635e547ca76bd2d30ae20ae889f2c325c0677e8"
+        }
+      }
+    },
+    {
+      "id": "transitions",
+      "name": "Transitions",
+      "description": "Morphs a first frame into a last frame with a transition LoRA on LTX-2.5.",
+      "template": "plain",
+      "enabled": true,
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/transitions.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Transitions",
+        "negativePrompt": "",
+        "acceptsReferenceImages": {
+          "min": 2,
+          "max": 2,
+          "slotLabels": [
+            "First frame",
+            "Last frame"
+          ]
+        },
+        "controls": {
+          "ff_strength_model_1": {
+            "min": 0,
+            "max": 1.5,
+            "step": 0.05,
+            "default": 1,
+            "label": "Effect strength"
+          },
+          "ff_value_2": {
+            "min": 2,
+            "max": 8,
+            "step": 1,
+            "default": 5,
+            "label": "Seconds"
+          }
+        },
+        "ff_strength_model_1": 1,
+        "ff_value_2": 5,
+        "reclaimVramBeforeSampling": true,
+        "reclaimVramBeforeDecode": true,
+        "requirements": {
+          "minVramGB": 24,
+          "recommendedVramGB": 32,
+          "sizeGB": 39.08
+        },
+        "extraModels": [
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-audio-vae-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-video-vae-conv-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors"
+          },
+          {
+            "dir": "diffusion_models",
+            "filename": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors"
+          },
+          {
+            "dir": "loras",
+            "filename": "ltx2.3-transition.safetensors",
+            "url": "https://huggingface.co/joyfox/LTX-2.3-Transition-LORA/resolve/685118b10fdc2aea63b47bbc6c395fe8c602db53/ltx2.3-transition.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": 364866540,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": 15372969374,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": 1452269922,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": 21504034224,
+          "https://huggingface.co/joyfox/LTX-2.3-Transition-LORA/resolve/685118b10fdc2aea63b47bbc6c395fe8c602db53/ltx2.3-transition.safetensors": 390229424
+        },
+        "checksums": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": "c52733d37f6a7fb7949c3dc0fb468c6cb2169e4d836983a73babb9f0d54837a5",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": "6ce688a0aa98a5fa36a9f1e6c3f42152a498cc2b53ee8c15674c64244f91487f",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": "685b06ee3d9b2039647698fc4ea33175112462fc374e2777312c907897dfce8d",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": "c4279eeff115cbeaca494bd2183e7d768c38fe85a184dc6afbb7159157c44334",
+          "https://huggingface.co/joyfox/LTX-2.3-Transition-LORA/resolve/685118b10fdc2aea63b47bbc6c395fe8c602db53/ltx2.3-transition.safetensors": "ba420d6fefafced8e317e2d6ff951b312b52f534377d016b491877a00b830d33"
+        }
+      }
+    },
+    {
+      "id": "truck-ad",
+      "name": "Truck Ad",
+      "description": "A toy delivery truck with your product printed on its side drives up and parks beside it.",
+      "template": "plain",
+      "enabled": true,
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/truck-ad.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Truck Ad",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_value_1": {
+            "min": 2,
+            "max": 10,
+            "step": 1,
+            "default": 5,
+            "label": "Seconds"
+          },
+          "ff_aspect_ratio_2": {
+            "kind": "choice",
+            "options": [
+              {
+                "value": "16:9 (Widescreen)",
+                "label": "16:9 (Widescreen)"
+              },
+              {
+                "value": "9:16 (Portrait Widescreen)",
+                "label": "9:16 (Portrait Widescreen)"
+              },
+              {
+                "value": "1:1 (Square)",
+                "label": "1:1 (Square)"
+              },
+              {
+                "value": "4:3 (Standard)",
+                "label": "4:3 (Standard)"
+              },
+              {
+                "value": "3:4 (Portrait Standard)",
+                "label": "3:4 (Portrait Standard)"
+              },
+              {
+                "value": "21:9 (Ultrawide)",
+                "label": "21:9 (Ultrawide)"
+              }
+            ],
+            "default": "16:9 (Widescreen)",
+            "label": "Aspect ratio"
+          }
+        },
+        "ff_value_1": 5,
+        "ff_aspect_ratio_2": "16:9 (Widescreen)",
+        "reclaimVramBeforeSampling": true,
+        "reclaimVramBeforeDecode": true,
+        "requirements": {
+          "minVramGB": 24,
+          "recommendedVramGB": 32,
+          "sizeGB": 39.69
+        },
+        "extraModels": [
+          {
+            "dir": "latent_upscale_models",
+            "filename": "ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors"
+          },
+          {
+            "dir": "diffusion_models",
+            "filename": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-video-vae-conv-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-audio-vae-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors": 995778752,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": 21504034224,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": 1452269922,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": 364866540,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": 15372969374
+        },
+        "checksums": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors": "eb5a71fe4068ee87ccdb1c3aa635e547ca76bd2d30ae20ae889f2c325c0677e8",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": "c4279eeff115cbeaca494bd2183e7d768c38fe85a184dc6afbb7159157c44334",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": "685b06ee3d9b2039647698fc4ea33175112462fc374e2777312c907897dfce8d",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": "c52733d37f6a7fb7949c3dc0fb468c6cb2169e4d836983a73babb9f0d54837a5",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": "6ce688a0aa98a5fa36a9f1e6c3f42152a498cc2b53ee8c15674c64244f91487f"
+        }
+      }
+    },
+    {
+      "id": "video",
+      "name": "Image to Video",
+      "description": "Animates a still into a shot with synchronized audio, two stages with LTX-2.5.",
+      "template": "plain",
+      "enabled": true,
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/video.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Image to Video",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_value_1": {
+            "min": 2,
+            "max": 10,
+            "step": 1,
+            "default": 5,
+            "label": "Seconds"
+          },
+          "ff_aspect_ratio_2": {
+            "kind": "choice",
+            "options": [
+              {
+                "value": "16:9 (Widescreen)",
+                "label": "16:9 (Widescreen)"
+              },
+              {
+                "value": "9:16 (Portrait Widescreen)",
+                "label": "9:16 (Portrait Widescreen)"
+              },
+              {
+                "value": "1:1 (Square)",
+                "label": "1:1 (Square)"
+              },
+              {
+                "value": "4:3 (Standard)",
+                "label": "4:3 (Standard)"
+              },
+              {
+                "value": "3:4 (Portrait Standard)",
+                "label": "3:4 (Portrait Standard)"
+              },
+              {
+                "value": "21:9 (Ultrawide)",
+                "label": "21:9 (Ultrawide)"
+              }
+            ],
+            "default": "16:9 (Widescreen)",
+            "label": "Aspect ratio"
+          }
+        },
+        "ff_value_1": 5,
+        "ff_aspect_ratio_2": "16:9 (Widescreen)",
+        "reclaimVramBeforeSampling": true,
+        "reclaimVramBeforeDecode": true,
+        "requirements": {
+          "minVramGB": 24,
+          "recommendedVramGB": 32,
+          "sizeGB": 39.69
+        },
+        "extraModels": [
+          {
+            "dir": "latent_upscale_models",
+            "filename": "ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors"
+          },
+          {
+            "dir": "diffusion_models",
+            "filename": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-video-vae-conv-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-audio-vae-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors": 995778752,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": 21504034224,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": 1452269922,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": 364866540,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": 15372969374
+        },
+        "checksums": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors": "eb5a71fe4068ee87ccdb1c3aa635e547ca76bd2d30ae20ae889f2c325c0677e8",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": "c4279eeff115cbeaca494bd2183e7d768c38fe85a184dc6afbb7159157c44334",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": "685b06ee3d9b2039647698fc4ea33175112462fc374e2777312c907897dfce8d",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": "c52733d37f6a7fb7949c3dc0fb468c6cb2169e4d836983a73babb9f0d54837a5",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": "6ce688a0aa98a5fa36a9f1e6c3f42152a498cc2b53ee8c15674c64244f91487f"
+        }
+      }
+    },
+    {
+      "id": "video-t2v",
+      "name": "Text to Video",
+      "description": "A shot with synchronized audio from a prompt, two stages with LTX-2.5.",
+      "template": "plain",
+      "enabled": true,
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/video-t2v.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Text to Video",
+        "negativePrompt": "",
+        "controls": {
+          "ff_value_1": {
+            "min": 2,
+            "max": 10,
+            "step": 1,
+            "default": 5,
+            "label": "Seconds"
+          },
+          "ff_aspect_ratio_2": {
+            "kind": "choice",
+            "options": [
+              {
+                "value": "16:9 (Widescreen)",
+                "label": "16:9 (Widescreen)"
+              },
+              {
+                "value": "9:16 (Portrait Widescreen)",
+                "label": "9:16 (Portrait Widescreen)"
+              },
+              {
+                "value": "1:1 (Square)",
+                "label": "1:1 (Square)"
+              },
+              {
+                "value": "4:3 (Standard)",
+                "label": "4:3 (Standard)"
+              },
+              {
+                "value": "3:4 (Portrait Standard)",
+                "label": "3:4 (Portrait Standard)"
+              },
+              {
+                "value": "21:9 (Ultrawide)",
+                "label": "21:9 (Ultrawide)"
+              }
+            ],
+            "default": "16:9 (Widescreen)",
+            "label": "Aspect ratio"
+          }
+        },
+        "ff_value_1": 5,
+        "ff_aspect_ratio_2": "16:9 (Widescreen)",
+        "reclaimVramBeforeSampling": true,
+        "reclaimVramBeforeDecode": true,
+        "requirements": {
+          "minVramGB": 24,
+          "recommendedVramGB": 32,
+          "sizeGB": 39.69
+        },
+        "extraModels": [
+          {
+            "dir": "latent_upscale_models",
+            "filename": "ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors"
+          },
+          {
+            "dir": "diffusion_models",
+            "filename": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-video-vae-conv-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-audio-vae-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors": 995778752,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": 21504034224,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": 1452269922,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": 364866540,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": 15372969374
+        },
+        "checksums": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors": "eb5a71fe4068ee87ccdb1c3aa635e547ca76bd2d30ae20ae889f2c325c0677e8",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": "c4279eeff115cbeaca494bd2183e7d768c38fe85a184dc6afbb7159157c44334",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": "685b06ee3d9b2039647698fc4ea33175112462fc374e2777312c907897dfce8d",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": "c52733d37f6a7fb7949c3dc0fb468c6cb2169e4d836983a73babb9f0d54837a5",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": "6ce688a0aa98a5fa36a9f1e6c3f42152a498cc2b53ee8c15674c64244f91487f"
+        }
+      }
+    },
+    {
+      "id": "volcano-ad",
+      "name": "Volcano Ad",
+      "description": "The background turns into an erupting volcano behind your product.",
+      "template": "plain",
+      "enabled": true,
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/volcano-ad.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Volcano Ad",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_value_1": {
+            "min": 720,
+            "max": 1280,
+            "step": 1,
+            "default": 1280,
+            "label": "Format"
+          },
+          "ff_value_2": {
+            "min": 720,
+            "max": 1280,
+            "step": 1,
+            "default": 720,
+            "label": "Format"
+          },
+          "ff_value_3": {
+            "min": 2,
+            "max": 6,
+            "step": 1,
+            "default": 5,
+            "label": "Seconds"
+          },
+          "ff_strength_model_4": {
+            "min": 0,
+            "max": 1.5,
+            "step": 0.05,
+            "default": 1,
+            "label": "Transition strength"
+          }
+        },
+        "ff_value_1": 1280,
+        "ff_value_2": 720,
+        "ff_value_3": 5,
+        "ff_strength_model_4": 1,
+        "reclaimVramBeforeSampling": true,
+        "reclaimVramBeforeDecode": true,
+        "requirements": {
+          "minVramGB": 24,
+          "recommendedVramGB": 32,
+          "sizeGB": 50.11
+        },
+        "extraModels": [
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-audio-vae-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ltx-2.5-video-vae-conv-bf16.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors"
+          },
+          {
+            "dir": "diffusion_models",
+            "filename": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors"
+          },
+          {
+            "dir": "loras",
+            "filename": "ltx2.3-transition.safetensors",
+            "url": "https://huggingface.co/joyfox/LTX-2.3-Transition-LORA/resolve/685118b10fdc2aea63b47bbc6c395fe8c602db53/ltx2.3-transition.safetensors"
+          },
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": 364866540,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": 15372969374,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": 1452269922,
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": 21504034224,
+          "https://huggingface.co/joyfox/LTX-2.3-Transition-LORA/resolve/685118b10fdc2aea63b47bbc6c395fe8c602db53/ltx2.3-transition.safetensors": 390229424,
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-audio-vae-bf16.safetensors": "c52733d37f6a7fb7949c3dc0fb468c6cb2169e4d836983a73babb9f0d54837a5",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors": "6ce688a0aa98a5fa36a9f1e6c3f42152a498cc2b53ee8c15674c64244f91487f",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/vae/ltx-2.5-video-vae-conv-bf16.safetensors": "685b06ee3d9b2039647698fc4ea33175112462fc374e2777312c907897dfce8d",
+          "https://huggingface.co/Lightricks/LTX-2.5/resolve/69ecadd4932572caf956135d41cbcdbd697aa442/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors": "c4279eeff115cbeaca494bd2183e7d768c38fe85a184dc6afbb7159157c44334",
+          "https://huggingface.co/joyfox/LTX-2.3-Transition-LORA/resolve/685118b10fdc2aea63b47bbc6c395fe8c602db53/ltx2.3-transition.safetensors": "ba420d6fefafced8e317e2d6ff951b312b52f534377d016b491877a00b830d33",
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    }
+  ]
+}

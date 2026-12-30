@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "ff-image-other-lite",
+  "name": "Freefield Image Lite (Z-Image NVFP4)",
+  "version": "1.0.0",
+  "author": "Freefield / Magnavex",
+  "description": "Converted Freefield workflows for Freefield Image Lite (Z-Image NVFP4).",
+  "presets": [
+    {
+      "id": "z-image",
+      "name": "Z-Image Turbo",
+      "description": "Fast text to image with Z-Image Turbo, 8 steps; the lab makes its reference photos with it.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/lite_z-image.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Z-Image Turbo (Lite)",
+        "negativePrompt": "",
+        "controls": {
+          "ff_width_1": {
+            "min": 768,
+            "max": 1536,
+            "step": 1,
+            "default": 1024,
+            "label": "Width"
+          },
+          "ff_height_2": {
+            "min": 768,
+            "max": 1536,
+            "step": 1,
+            "default": 1024,
+            "label": "Height"
+          },
+          "ff_steps_3": {
+            "min": 4,
+            "max": 16,
+            "step": 1,
+            "default": 8,
+            "label": "Steps"
+          }
+        },
+        "ff_width_1": 1024,
+        "ff_height_2": 1024,
+        "ff_steps_3": 8,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 8.32
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "z_image_turbo_nvfp4.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/6fc90a3b1b653e935a0d175e260736de25b84df5/split_files/diffusion_models/z_image_turbo_nvfp4.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/6fc90a3b1b653e935a0d175e260736de25b84df5/split_files/vae/ae.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen_3_4b_fp4_mixed.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/6fc90a3b1b653e935a0d175e260736de25b84df5/split_files/text_encoders/qwen_3_4b_fp4_mixed.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/6fc90a3b1b653e935a0d175e260736de25b84df5/split_files/diffusion_models/z_image_turbo_nvfp4.safetensors": 4509509600,
+          "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/6fc90a3b1b653e935a0d175e260736de25b84df5/split_files/vae/ae.safetensors": 335304388,
+          "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/6fc90a3b1b653e935a0d175e260736de25b84df5/split_files/text_encoders/qwen_3_4b_fp4_mixed.safetensors": 3479416193
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/6fc90a3b1b653e935a0d175e260736de25b84df5/split_files/diffusion_models/z_image_turbo_nvfp4.safetensors": "a553c889dbcb910de4c98293237573219a37007c1074a3f04576646a088bd5c8",
+          "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/6fc90a3b1b653e935a0d175e260736de25b84df5/split_files/vae/ae.safetensors": "afc8e28272cd15db3919bacdb6918ce9c1ed22e96cb12c4d5ed0fba823529e38",
+          "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/6fc90a3b1b653e935a0d175e260736de25b84df5/split_files/text_encoders/qwen_3_4b_fp4_mixed.safetensors": "7ca32dcf07dfe7692945d80fff86e3a74cb83c6206b9b223ac6836b939bb85d6"
+        }
+      }
+    }
+  ]
+}

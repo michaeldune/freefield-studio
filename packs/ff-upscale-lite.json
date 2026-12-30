@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "id": "ff-upscale-lite",
+  "name": "Freefield Enhance Lite (SeedVR2 NVFP4)",
+  "version": "1.0.0",
+  "author": "Freefield / Magnavex",
+  "description": "Converted Freefield workflows for Freefield Enhance Lite (SeedVR2 NVFP4).",
+  "presets": [
+    {
+      "id": "upscale",
+      "name": "Upscale Image",
+      "description": "SeedVR2 restores detail while enlarging 2× or 4×.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/lite_upscale.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Upscale Image (Lite)",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_resize_type_multiplier_1": {
+            "min": 2,
+            "max": 4,
+            "step": 1,
+            "default": 4,
+            "label": "Scale"
+          }
+        },
+        "ff_resize_type_multiplier_1": 4,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 2.5
+        },
+        "extraModels": [
+          {
+            "dir": "vae",
+            "filename": "seedvr2_ema_vae_fp16.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/SeedVR2/resolve/a31b4bb015e3c4c5e0f518cfbe071c808e3929ce/vae/seedvr2_ema_vae_fp16.safetensors"
+          },
+          {
+            "dir": "diffusion_models",
+            "filename": "seedvr2_3b_nvfp4.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/SeedVR2/resolve/a31b4bb015e3c4c5e0f518cfbe071c808e3929ce/diffusion_models/seedvr2_3b_nvfp4.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Comfy-Org/SeedVR2/resolve/a31b4bb015e3c4c5e0f518cfbe071c808e3929ce/vae/seedvr2_ema_vae_fp16.safetensors": 501324814,
+          "https://huggingface.co/Comfy-Org/SeedVR2/resolve/a31b4bb015e3c4c5e0f518cfbe071c808e3929ce/diffusion_models/seedvr2_3b_nvfp4.safetensors": 1996687726
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/SeedVR2/resolve/a31b4bb015e3c4c5e0f518cfbe071c808e3929ce/vae/seedvr2_ema_vae_fp16.safetensors": "20678548f420d98d26f11442d3528f8b8c94e57ee046ef93dbb7633da8612ca1",
+          "https://huggingface.co/Comfy-Org/SeedVR2/resolve/a31b4bb015e3c4c5e0f518cfbe071c808e3929ce/diffusion_models/seedvr2_3b_nvfp4.safetensors": "c8dea38b04d43295621726e2cd371c0d2d001006169c113aea17950f2cb2e295"
+        }
+      }
+    },
+    {
+      "id": "upscale-video",
+      "name": "Upscale Video",
+      "description": "SeedVR2 restores and doubles the resolution of a clip.",
+      "template": "plain",
+      "enabled": true,
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/lite_upscale-video.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Upscale Video (Lite)",
+        "negativePrompt": "",
+        "acceptsReferenceVideos": {
+          "min": 1,
+          "max": 1,
+          "soundtrack": false
+        },
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 2.5
+        },
+        "extraModels": [
+          {
+            "dir": "vae",
+            "filename": "seedvr2_ema_vae_fp16.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/SeedVR2/resolve/a31b4bb015e3c4c5e0f518cfbe071c808e3929ce/vae/seedvr2_ema_vae_fp16.safetensors"
+          },
+          {
+            "dir": "diffusion_models",
+            "filename": "seedvr2_3b_nvfp4.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/SeedVR2/resolve/a31b4bb015e3c4c5e0f518cfbe071c808e3929ce/diffusion_models/seedvr2_3b_nvfp4.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Comfy-Org/SeedVR2/resolve/a31b4bb015e3c4c5e0f518cfbe071c808e3929ce/vae/seedvr2_ema_vae_fp16.safetensors": 501324814,
+          "https://huggingface.co/Comfy-Org/SeedVR2/resolve/a31b4bb015e3c4c5e0f518cfbe071c808e3929ce/diffusion_models/seedvr2_3b_nvfp4.safetensors": 1996687726
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/SeedVR2/resolve/a31b4bb015e3c4c5e0f518cfbe071c808e3929ce/vae/seedvr2_ema_vae_fp16.safetensors": "20678548f420d98d26f11442d3528f8b8c94e57ee046ef93dbb7633da8612ca1",
+          "https://huggingface.co/Comfy-Org/SeedVR2/resolve/a31b4bb015e3c4c5e0f518cfbe071c808e3929ce/diffusion_models/seedvr2_3b_nvfp4.safetensors": "c8dea38b04d43295621726e2cd371c0d2d001006169c113aea17950f2cb2e295"
+        }
+      }
+    }
+  ]
+}

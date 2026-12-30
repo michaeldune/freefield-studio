@@ -1,0 +1,143 @@
+{
+  "57": {
+    "class_type": "SaveAudioAdvanced",
+    "inputs": {
+      "audio": [
+        "52:12",
+        0
+      ],
+      "filename_prefix": "FreefieldStudio_sfx",
+      "format": "mp3",
+      "format.quality": "V0"
+    },
+    "_meta": {
+      "title": "Save Audio (Advanced)"
+    }
+  },
+  "52:3": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": [
+        "52:25",
+        0
+      ],
+      "positive": [
+        "52:6",
+        0
+      ],
+      "negative": [
+        "52:7",
+        0
+      ],
+      "latent_image": [
+        "52:11",
+        0
+      ],
+      "seed": "{{seed}}",
+      "steps": 8,
+      "cfg": 1,
+      "sampler_name": "lcm",
+      "scheduler": "simple",
+      "denoise": 1
+    },
+    "_meta": {
+      "title": "KSampler"
+    }
+  },
+  "52:6": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "clip": [
+        "52:26",
+        0
+      ],
+      "text": [
+        "52:31",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "CLIP Text Encode (Prompt)"
+    }
+  },
+  "52:7": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "clip": [
+        "52:26",
+        0
+      ],
+      "text": ""
+    },
+    "_meta": {
+      "title": "CLIP Text Encode (Prompt)"
+    }
+  },
+  "52:11": {
+    "class_type": "EmptyLatentAudio",
+    "inputs": {
+      "seconds": [
+        "52:36",
+        0
+      ],
+      "batch_size": 1
+    },
+    "_meta": {
+      "title": "Empty Latent Audio"
+    }
+  },
+  "52:12": {
+    "class_type": "VAEDecodeAudio",
+    "inputs": {
+      "samples": [
+        "52:3",
+        0
+      ],
+      "vae": [
+        "52:25",
+        2
+      ]
+    },
+    "_meta": {
+      "title": "VAE Decode Audio"
+    }
+  },
+  "52:25": {
+    "class_type": "CheckpointLoaderSimple",
+    "inputs": {
+      "ckpt_name": "stable_audio_3_medium.safetensors"
+    },
+    "_meta": {
+      "title": "Load Checkpoint"
+    }
+  },
+  "52:26": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "t5gemma_b_b_ul2.safetensors",
+      "type": "stable_audio",
+      "device": "default"
+    },
+    "_meta": {
+      "title": "Load CLIP"
+    }
+  },
+  "52:31": {
+    "class_type": "PrimitiveStringMultiline",
+    "inputs": {
+      "value": "{{prompt}}"
+    },
+    "_meta": {
+      "title": "User: short description (USER_INPUT in template)"
+    }
+  },
+  "52:36": {
+    "class_type": "PrimitiveFloat",
+    "inputs": {
+      "value": "{{ff_value_1}}"
+    },
+    "_meta": {
+      "title": "Float (Duration)"
+    }
+  }
+}

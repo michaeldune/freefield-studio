@@ -1,0 +1,56 @@
+{
+  "id": "freefield-studio",
+  "name": "Freefield Studio",
+  "version": "1.0.0",
+  "author": "Freefield / Magnavex",
+  "description": "All-in-one local AI creative studio inside SimpliGen: 112 converted Freefield workflows for image, video, VFX, camera controls, cinema studio, audio, and enhancement with Lite VRAM optimization.",
+  "icon": "icon.png",
+  "toolkit": "^1.4.0",
+  "entry": "index.html",
+  "homepage": "https://github.com/neuregex/freefield",
+  "permissions": [
+    "files",
+    "gallery",
+    "presets",
+    "run",
+    "media",
+    "characters"
+  ],
+  "packs": [
+    "packs/ff-audio.json",
+    "packs/ff-audio-lite.json",
+    "packs/ff-core.json",
+    "packs/ff-image-flux3.json",
+    "packs/ff-image-flux3-lite.json",
+    "packs/ff-image-krea2.json",
+    "packs/ff-image-krea2-lite.json",
+    "packs/ff-image-other.json",
+    "packs/ff-image-other-lite.json",
+    "packs/ff-image-qwen.json",
+    "packs/ff-image-qwen-lite.json",
+    "packs/ff-upscale.json",
+    "packs/ff-upscale-lite.json",
+    "packs/ff-video-effects.json",
+    "packs/ff-video-effects-lite.json",
+    "packs/ff-video-h3.json",
+    "packs/ff-video-h3-lite.json",
+    "packs/ff-video-ltx25.json",
+    "packs/ff-video-ltx25-lite.json",
+    "packs/ff-video-wan.json",
+    "packs/ff-video-wan-lite.json"
+  ],
+  "sendTo": [
+    {
+      "accepts": "image",
+      "label": "Open Image in Freefield Studio"
+    },
+    {
+      "accepts": "video",
+      "label": "Open Video in Freefield Studio"
+    },
+    {
+      "accepts": "audio",
+      "label": "Open Audio in Freefield Studio"
+    }
+  ]
+}

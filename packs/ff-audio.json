@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "id": "ff-audio",
+  "name": "Freefield Audio & Music",
+  "version": "1.0.0",
+  "author": "Freefield / Magnavex",
+  "description": "Converted Freefield workflows for Freefield Audio & Music.",
+  "presets": [
+    {
+      "id": "music",
+      "name": "Music",
+      "description": "A full song from a style description and optional lyrics, with MiniMax Music 3.",
+      "template": "plain",
+      "enabled": true,
+      "audio": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/music.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Music",
+        "negativePrompt": "",
+        "controls": {
+          "ff_lyrics_1": {
+            "kind": "text",
+            "multiline": true,
+            "default": "",
+            "label": "Lyrics (optional)"
+          },
+          "ff_max_duration_2": {
+            "min": 10,
+            "max": 240,
+            "step": 1,
+            "default": 60,
+            "label": "Max seconds"
+          }
+        },
+        "ff_lyrics_1": "",
+        "ff_max_duration_2": 60,
+        "reclaimVramBeforeSampling": true,
+        "reclaimVramBeforeDecode": true,
+        "requirements": {
+          "minVramGB": 12,
+          "recommendedVramGB": 16,
+          "sizeGB": 14.33
+        },
+        "extraModels": [
+          {
+            "dir": "text_encoders",
+            "filename": "minimax_music3_text_encoder_pruned_int8_convrot.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-Music-3/resolve/9e364ccd290a401561091fb441ed19cd7de92550/text_encoders/minimax_music3_text_encoder_pruned_int8_convrot.safetensors"
+          },
+          {
+            "dir": "diffusion_models",
+            "filename": "minimax_music3_dit_fp16.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-Music-3/resolve/9e364ccd290a401561091fb441ed19cd7de92550/diffusion_models/minimax_music3_dit_fp16.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "minimax_music3_dav.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-Music-3/resolve/9e364ccd290a401561091fb441ed19cd7de92550/vae/minimax_music3_dav.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Comfy-Org/MiniMax-Music-3/resolve/9e364ccd290a401561091fb441ed19cd7de92550/text_encoders/minimax_music3_text_encoder_pruned_int8_convrot.safetensors": 9196611886,
+          "https://huggingface.co/Comfy-Org/MiniMax-Music-3/resolve/9e364ccd290a401561091fb441ed19cd7de92550/diffusion_models/minimax_music3_dit_fp16.safetensors": 4914197682,
+          "https://huggingface.co/Comfy-Org/MiniMax-Music-3/resolve/9e364ccd290a401561091fb441ed19cd7de92550/vae/minimax_music3_dav.safetensors": 216696128
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/MiniMax-Music-3/resolve/9e364ccd290a401561091fb441ed19cd7de92550/text_encoders/minimax_music3_text_encoder_pruned_int8_convrot.safetensors": "010b7416d2336a08c711bc22ee65849c9623069ddb7d89bec011a75699e52014",
+          "https://huggingface.co/Comfy-Org/MiniMax-Music-3/resolve/9e364ccd290a401561091fb441ed19cd7de92550/diffusion_models/minimax_music3_dit_fp16.safetensors": "45494a2b6b69af115902ff28eaf54118d19067aa54da01000f3e3efce7ba0e34",
+          "https://huggingface.co/Comfy-Org/MiniMax-Music-3/resolve/9e364ccd290a401561091fb441ed19cd7de92550/vae/minimax_music3_dav.safetensors": "2a32155b769be01445fcc2a8663b910fc9e1751e18dc1c3ec528064512d9ef0c"
+        }
+      }
+    },
+    {
+      "id": "sfx",
+      "name": "Sound Effects",
+      "description": "Music beds, instruments, ambiences and one-shots with Stable Audio 3.",
+      "template": "plain",
+      "enabled": true,
+      "audio": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/sfx.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Sound Effects",
+        "negativePrompt": "",
+        "controls": {
+          "ff_value_1": {
+            "min": 1,
+            "max": 180,
+            "step": 1,
+            "default": 150,
+            "label": "Seconds"
+          }
+        },
+        "ff_value_1": 150,
+        "reclaimVramBeforeSampling": true,
+        "reclaimVramBeforeDecode": true,
+        "requirements": {
+          "minVramGB": 16,
+          "recommendedVramGB": 24,
+          "sizeGB": 10.41
+        },
+        "extraModels": [
+          {
+            "dir": "checkpoints",
+            "filename": "stable_audio_3_medium.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/stable-audio-3/resolve/75aad8836271cb5a5123fb58304fae5d3bb4b0f9/checkpoints/stable_audio_3_medium.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "t5gemma_b_b_ul2.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/stable-audio-3/resolve/75aad8836271cb5a5123fb58304fae5d3bb4b0f9/text_encoders/t5gemma_b_b_ul2.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Comfy-Org/stable-audio-3/resolve/75aad8836271cb5a5123fb58304fae5d3bb4b0f9/checkpoints/stable_audio_3_medium.safetensors": 9222116660,
+          "https://huggingface.co/Comfy-Org/stable-audio-3/resolve/75aad8836271cb5a5123fb58304fae5d3bb4b0f9/text_encoders/t5gemma_b_b_ul2.safetensors": 1187264003
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/stable-audio-3/resolve/75aad8836271cb5a5123fb58304fae5d3bb4b0f9/checkpoints/stable_audio_3_medium.safetensors": "48d9c65e290e7bcd5194e0633bfc2424a59ee9683f5c2d58762d997b7d8ce0b5",
+          "https://huggingface.co/Comfy-Org/stable-audio-3/resolve/75aad8836271cb5a5123fb58304fae5d3bb4b0f9/text_encoders/t5gemma_b_b_ul2.safetensors": "1e1eba25be8872edb0d3c6335c6658fd6388e7b14b60da6e454e404cfcd8150e"
+        }
+      }
+    }
+  ]
+}

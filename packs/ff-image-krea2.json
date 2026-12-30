@@ -1,0 +1,1173 @@
+{
+  "schemaVersion": 1,
+  "id": "ff-image-krea2",
+  "name": "Freefield Image (Krea 2 & Styles)",
+  "version": "1.0.0",
+  "author": "Freefield / Magnavex",
+  "description": "Converted Freefield workflows for Freefield Image (Krea 2 & Styles).",
+  "presets": [
+    {
+      "id": "style-reference",
+      "name": "Style Reference",
+      "description": "Paints anything you describe in the style of a reference image (Krea 2 Turbo with a style-reference LoRA).",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/style-reference.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Style Reference",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_aspect_ratio_1": {
+            "kind": "choice",
+            "options": [
+              {
+                "value": "1:1 (Square)",
+                "label": "1:1 (Square)"
+              },
+              {
+                "value": "2:3 (Portrait Photo)",
+                "label": "2:3 (Portrait Photo)"
+              },
+              {
+                "value": "3:2 (Photo)",
+                "label": "3:2 (Photo)"
+              },
+              {
+                "value": "3:4 (Portrait Standard)",
+                "label": "3:4 (Portrait Standard)"
+              },
+              {
+                "value": "4:3 (Standard)",
+                "label": "4:3 (Standard)"
+              },
+              {
+                "value": "9:16 (Portrait Widescreen)",
+                "label": "9:16 (Portrait Widescreen)"
+              },
+              {
+                "value": "16:9 (Widescreen)",
+                "label": "16:9 (Widescreen)"
+              },
+              {
+                "value": "21:9 (Ultrawide)",
+                "label": "21:9 (Ultrawide)"
+              }
+            ],
+            "default": "1:1 (Square)",
+            "label": "Aspect ratio"
+          },
+          "ff_megapixels_2": {
+            "min": 0.5,
+            "max": 2,
+            "step": 0.25,
+            "default": 1,
+            "label": "Megapixels"
+          }
+        },
+        "ff_aspect_ratio_1": "1:1 (Square)",
+        "ff_megapixels_2": 1,
+        "reclaimVramBeforeSampling": true,
+        "reclaimVramBeforeDecode": true,
+        "requirements": {
+          "minVramGB": 16,
+          "recommendedVramGB": 24,
+          "sizeGB": 19.45
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "krea2_turbo_int8_convrot.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/diffusion_models/krea2_turbo_int8_convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_fp8_scaled.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/text_encoders/qwen3vl_4b_fp8_scaled.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "qwen_image_vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/vae/qwen_image_vae.safetensors"
+          },
+          {
+            "dir": "loras",
+            "filename": "krea2_style_reference.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/loras/krea2_style_reference.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/diffusion_models/krea2_turbo_int8_convrot.safetensors": 13492686496,
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/text_encoders/qwen3vl_4b_fp8_scaled.safetensors": 5242467968,
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/vae/qwen_image_vae.safetensors": 253806246,
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/loras/krea2_style_reference.safetensors": 457111760
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/diffusion_models/krea2_turbo_int8_convrot.safetensors": "8e4eeda70dd5037ab1ba2bef6b417f9f901e26093117cf397f741fc1fdaaf3f1",
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/text_encoders/qwen3vl_4b_fp8_scaled.safetensors": "54bd5144df0bbc25dd6ccadfcb826b521445a1b06ae5a42570bdd2974ca87094",
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/vae/qwen_image_vae.safetensors": "a70580f0213e67967ee9c95f05bb400e8fb08307e017a924bf3441223e023d1f",
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/loras/krea2_style_reference.safetensors": "f50df5a9e62e4be8aa926a63dd5bb1a64770c4004f763c1208007ae13daa82b8"
+        }
+      }
+    },
+    {
+      "id": "styles--art-deco-watercolor-style",
+      "name": "Styles — Soft watercolor",
+      "description": "Text to image in one of Krea's nine official looks: watercolor, ink wash, retro anime, tarot and more.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/styles--art-deco-watercolor-style.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Styles",
+        "negativePrompt": "",
+        "controls": {
+          "ff_strength_model_1": {
+            "min": 0.3,
+            "max": 1.2,
+            "step": 0.05,
+            "default": 0.8,
+            "label": "Style strength"
+          },
+          "ff_aspect_ratio_2": {
+            "kind": "choice",
+            "options": [
+              {
+                "value": "1:1 (Square)",
+                "label": "1:1 (Square)"
+              },
+              {
+                "value": "2:3 (Portrait Photo)",
+                "label": "2:3 (Portrait Photo)"
+              },
+              {
+                "value": "3:2 (Photo)",
+                "label": "3:2 (Photo)"
+              },
+              {
+                "value": "3:4 (Portrait Standard)",
+                "label": "3:4 (Portrait Standard)"
+              },
+              {
+                "value": "4:3 (Standard)",
+                "label": "4:3 (Standard)"
+              },
+              {
+                "value": "9:16 (Portrait Widescreen)",
+                "label": "9:16 (Portrait Widescreen)"
+              },
+              {
+                "value": "16:9 (Widescreen)",
+                "label": "16:9 (Widescreen)"
+              },
+              {
+                "value": "21:9 (Ultrawide)",
+                "label": "21:9 (Ultrawide)"
+              }
+            ],
+            "default": "1:1 (Square)",
+            "label": "Aspect ratio"
+          },
+          "ff_megapixels_3": {
+            "min": 0.5,
+            "max": 2,
+            "step": 0.25,
+            "default": 1,
+            "label": "Megapixels"
+          }
+        },
+        "ff_strength_model_1": 0.8,
+        "ff_aspect_ratio_2": "1:1 (Square)",
+        "ff_megapixels_3": 1,
+        "reclaimVramBeforeSampling": true,
+        "reclaimVramBeforeDecode": true,
+        "requirements": {
+          "minVramGB": 16,
+          "recommendedVramGB": 24,
+          "sizeGB": 19.46
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "krea2_turbo_int8_convrot.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/diffusion_models/krea2_turbo_int8_convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_fp8_scaled.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/text_encoders/qwen3vl_4b_fp8_scaled.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "qwen_image_vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/vae/qwen_image_vae.safetensors"
+          },
+          {
+            "dir": "loras",
+            "filename": "krea2_softwatercolor.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/loras/krea2_softwatercolor.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/diffusion_models/krea2_turbo_int8_convrot.safetensors": 13492686496,
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/text_encoders/qwen3vl_4b_fp8_scaled.safetensors": 5242467968,
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/vae/qwen_image_vae.safetensors": 253806246,
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/loras/krea2_softwatercolor.safetensors": 469291992
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/diffusion_models/krea2_turbo_int8_convrot.safetensors": "8e4eeda70dd5037ab1ba2bef6b417f9f901e26093117cf397f741fc1fdaaf3f1",
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/text_encoders/qwen3vl_4b_fp8_scaled.safetensors": "54bd5144df0bbc25dd6ccadfcb826b521445a1b06ae5a42570bdd2974ca87094",
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/vae/qwen_image_vae.safetensors": "a70580f0213e67967ee9c95f05bb400e8fb08307e017a924bf3441223e023d1f",
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/loras/krea2_softwatercolor.safetensors": "3805e8655f19fbcac116542685e3f78f3a642e8fbfb857b5352bb32a4b3d445a"
+        }
+      }
+    },
+    {
+      "id": "styles--monochrome-ink-wash-style",
+      "name": "Styles — Ink wash",
+      "description": "Text to image in one of Krea's nine official looks: watercolor, ink wash, retro anime, tarot and more.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/styles--monochrome-ink-wash-style.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Styles",
+        "negativePrompt": "",
+        "controls": {
+          "ff_strength_model_1": {
+            "min": 0.3,
+            "max": 1.2,
+            "step": 0.05,
+            "default": 0.8,
+            "label": "Style strength"
+          },
+          "ff_aspect_ratio_2": {
+            "kind": "choice",
+            "options": [
+              {
+                "value": "1:1 (Square)",
+                "label": "1:1 (Square)"
+              },
+              {
+                "value": "2:3 (Portrait Photo)",
+                "label": "2:3 (Portrait Photo)"
+              },
+              {
+                "value": "3:2 (Photo)",
+                "label": "3:2 (Photo)"
+              },
+              {
+                "value": "3:4 (Portrait Standard)",
+                "label": "3:4 (Portrait Standard)"
+              },
+              {
+                "value": "4:3 (Standard)",
+                "label": "4:3 (Standard)"
+              },
+              {
+                "value": "9:16 (Portrait Widescreen)",
+                "label": "9:16 (Portrait Widescreen)"
+              },
+              {
+                "value": "16:9 (Widescreen)",
+                "label": "16:9 (Widescreen)"
+              },
+              {
+                "value": "21:9 (Ultrawide)",
+                "label": "21:9 (Ultrawide)"
+              }
+            ],
+            "default": "1:1 (Square)",
+            "label": "Aspect ratio"
+          },
+          "ff_megapixels_3": {
+            "min": 0.5,
+            "max": 2,
+            "step": 0.25,
+            "default": 1,
+            "label": "Megapixels"
+          }
+        },
+        "ff_strength_model_1": 0.8,
+        "ff_aspect_ratio_2": "1:1 (Square)",
+        "ff_megapixels_3": 1,
+        "reclaimVramBeforeSampling": true,
+        "reclaimVramBeforeDecode": true,
+        "requirements": {
+          "minVramGB": 16,
+          "recommendedVramGB": 24,
+          "sizeGB": 19.46
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "krea2_turbo_int8_convrot.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/diffusion_models/krea2_turbo_int8_convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_fp8_scaled.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/text_encoders/qwen3vl_4b_fp8_scaled.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "qwen_image_vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/vae/qwen_image_vae.safetensors"
+          },
+          {
+            "dir": "loras",
+            "filename": "krea2_darkbrush.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/loras/krea2_darkbrush.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/diffusion_models/krea2_turbo_int8_convrot.safetensors": 13492686496,
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/text_encoders/qwen3vl_4b_fp8_scaled.safetensors": 5242467968,
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/vae/qwen_image_vae.safetensors": 253806246,
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/loras/krea2_darkbrush.safetensors": 469291992
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/diffusion_models/krea2_turbo_int8_convrot.safetensors": "8e4eeda70dd5037ab1ba2bef6b417f9f901e26093117cf397f741fc1fdaaf3f1",
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/text_encoders/qwen3vl_4b_fp8_scaled.safetensors": "54bd5144df0bbc25dd6ccadfcb826b521445a1b06ae5a42570bdd2974ca87094",
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/vae/qwen_image_vae.safetensors": "a70580f0213e67967ee9c95f05bb400e8fb08307e017a924bf3441223e023d1f",
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/loras/krea2_darkbrush.safetensors": "f47c4316dd93af66e0518c93b582f459571d4925b519133770c73a52cd5db7c6"
+        }
+      }
+    },
+    {
+      "id": "styles--monochrome-stippling-style",
+      "name": "Styles — Stippling",
+      "description": "Text to image in one of Krea's nine official looks: watercolor, ink wash, retro anime, tarot and more.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/styles--monochrome-stippling-style.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Styles",
+        "negativePrompt": "",
+        "controls": {
+          "ff_strength_model_1": {
+            "min": 0.3,
+            "max": 1.2,
+            "step": 0.05,
+            "default": 0.8,
+            "label": "Style strength"
+          },
+          "ff_aspect_ratio_2": {
+            "kind": "choice",
+            "options": [
+              {
+                "value": "1:1 (Square)",
+                "label": "1:1 (Square)"
+              },
+              {
+                "value": "2:3 (Portrait Photo)",
+                "label": "2:3 (Portrait Photo)"
+              },
+              {
+                "value": "3:2 (Photo)",
+                "label": "3:2 (Photo)"
+              },
+              {
+                "value": "3:4 (Portrait Standard)",
+                "label": "3:4 (Portrait Standard)"
+              },
+              {
+                "value": "4:3 (Standard)",
+                "label": "4:3 (Standard)"
+              },
+              {
+                "value": "9:16 (Portrait Widescreen)",
+                "label": "9:16 (Portrait Widescreen)"
+              },
+              {
+                "value": "16:9 (Widescreen)",
+                "label": "16:9 (Widescreen)"
+              },
+              {
+                "value": "21:9 (Ultrawide)",
+                "label": "21:9 (Ultrawide)"
+              }
+            ],
+            "default": "1:1 (Square)",
+            "label": "Aspect ratio"
+          },
+          "ff_megapixels_3": {
+            "min": 0.5,
+            "max": 2,
+            "step": 0.25,
+            "default": 1,
+            "label": "Megapixels"
+          }
+        },
+        "ff_strength_model_1": 0.8,
+        "ff_aspect_ratio_2": "1:1 (Square)",
+        "ff_megapixels_3": 1,
+        "reclaimVramBeforeSampling": true,
+        "reclaimVramBeforeDecode": true,
+        "requirements": {
+          "minVramGB": 16,
+          "recommendedVramGB": 24,
+          "sizeGB": 19.46
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "krea2_turbo_int8_convrot.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/diffusion_models/krea2_turbo_int8_convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_fp8_scaled.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/text_encoders/qwen3vl_4b_fp8_scaled.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "qwen_image_vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/vae/qwen_image_vae.safetensors"
+          },
+          {
+            "dir": "loras",
+            "filename": "krea2_dotmatrix.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/loras/krea2_dotmatrix.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/diffusion_models/krea2_turbo_int8_convrot.safetensors": 13492686496,
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/text_encoders/qwen3vl_4b_fp8_scaled.safetensors": 5242467968,
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/vae/qwen_image_vae.safetensors": 253806246,
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/loras/krea2_dotmatrix.safetensors": 469291992
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/diffusion_models/krea2_turbo_int8_convrot.safetensors": "8e4eeda70dd5037ab1ba2bef6b417f9f901e26093117cf397f741fc1fdaaf3f1",
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/text_encoders/qwen3vl_4b_fp8_scaled.safetensors": "54bd5144df0bbc25dd6ccadfcb826b521445a1b06ae5a42570bdd2974ca87094",
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/vae/qwen_image_vae.safetensors": "a70580f0213e67967ee9c95f05bb400e8fb08307e017a924bf3441223e023d1f",
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/loras/krea2_dotmatrix.safetensors": "805aa30d863347222485b9d3ce81642dbc70a73cebc95ab57219d98b878fceec"
+        }
+      }
+    },
+    {
+      "id": "styles--naive-expressive-sketch-style",
+      "name": "Styles — Kid's drawing",
+      "description": "Text to image in one of Krea's nine official looks: watercolor, ink wash, retro anime, tarot and more.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/styles--naive-expressive-sketch-style.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Styles",
+        "negativePrompt": "",
+        "controls": {
+          "ff_strength_model_1": {
+            "min": 0.3,
+            "max": 1.2,
+            "step": 0.05,
+            "default": 0.8,
+            "label": "Style strength"
+          },
+          "ff_aspect_ratio_2": {
+            "kind": "choice",
+            "options": [
+              {
+                "value": "1:1 (Square)",
+                "label": "1:1 (Square)"
+              },
+              {
+                "value": "2:3 (Portrait Photo)",
+                "label": "2:3 (Portrait Photo)"
+              },
+              {
+                "value": "3:2 (Photo)",
+                "label": "3:2 (Photo)"
+              },
+              {
+                "value": "3:4 (Portrait Standard)",
+                "label": "3:4 (Portrait Standard)"
+              },
+              {
+                "value": "4:3 (Standard)",
+                "label": "4:3 (Standard)"
+              },
+              {
+                "value": "9:16 (Portrait Widescreen)",
+                "label": "9:16 (Portrait Widescreen)"
+              },
+              {
+                "value": "16:9 (Widescreen)",
+                "label": "16:9 (Widescreen)"
+              },
+              {
+                "value": "21:9 (Ultrawide)",
+                "label": "21:9 (Ultrawide)"
+              }
+            ],
+            "default": "1:1 (Square)",
+            "label": "Aspect ratio"
+          },
+          "ff_megapixels_3": {
+            "min": 0.5,
+            "max": 2,
+            "step": 0.25,
+            "default": 1,
+            "label": "Megapixels"
+          }
+        },
+        "ff_strength_model_1": 0.8,
+        "ff_aspect_ratio_2": "1:1 (Square)",
+        "ff_megapixels_3": 1,
+        "reclaimVramBeforeSampling": true,
+        "reclaimVramBeforeDecode": true,
+        "requirements": {
+          "minVramGB": 16,
+          "recommendedVramGB": 24,
+          "sizeGB": 19.46
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "krea2_turbo_int8_convrot.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/diffusion_models/krea2_turbo_int8_convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_fp8_scaled.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/text_encoders/qwen3vl_4b_fp8_scaled.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "qwen_image_vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/vae/qwen_image_vae.safetensors"
+          },
+          {
+            "dir": "loras",
+            "filename": "krea2_kidsdrawing.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/loras/krea2_kidsdrawing.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/diffusion_models/krea2_turbo_int8_convrot.safetensors": 13492686496,
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/text_encoders/qwen3vl_4b_fp8_scaled.safetensors": 5242467968,
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/vae/qwen_image_vae.safetensors": 253806246,
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/loras/krea2_kidsdrawing.safetensors": 469291992
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/diffusion_models/krea2_turbo_int8_convrot.safetensors": "8e4eeda70dd5037ab1ba2bef6b417f9f901e26093117cf397f741fc1fdaaf3f1",
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/text_encoders/qwen3vl_4b_fp8_scaled.safetensors": "54bd5144df0bbc25dd6ccadfcb826b521445a1b06ae5a42570bdd2974ca87094",
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/vae/qwen_image_vae.safetensors": "a70580f0213e67967ee9c95f05bb400e8fb08307e017a924bf3441223e023d1f",
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/loras/krea2_kidsdrawing.safetensors": "8c1d45d204aeb4e34a7d9e16a7d473917592ba0048b03f4e03e037e3578ca500"
+        }
+      }
+    },
+    {
+      "id": "styles--textured-abstract-style",
+      "name": "Styles — Neon drip",
+      "description": "Text to image in one of Krea's nine official looks: watercolor, ink wash, retro anime, tarot and more.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/styles--textured-abstract-style.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Styles",
+        "negativePrompt": "",
+        "controls": {
+          "ff_strength_model_1": {
+            "min": 0.3,
+            "max": 1.2,
+            "step": 0.05,
+            "default": 0.8,
+            "label": "Style strength"
+          },
+          "ff_aspect_ratio_2": {
+            "kind": "choice",
+            "options": [
+              {
+                "value": "1:1 (Square)",
+                "label": "1:1 (Square)"
+              },
+              {
+                "value": "2:3 (Portrait Photo)",
+                "label": "2:3 (Portrait Photo)"
+              },
+              {
+                "value": "3:2 (Photo)",
+                "label": "3:2 (Photo)"
+              },
+              {
+                "value": "3:4 (Portrait Standard)",
+                "label": "3:4 (Portrait Standard)"
+              },
+              {
+                "value": "4:3 (Standard)",
+                "label": "4:3 (Standard)"
+              },
+              {
+                "value": "9:16 (Portrait Widescreen)",
+                "label": "9:16 (Portrait Widescreen)"
+              },
+              {
+                "value": "16:9 (Widescreen)",
+                "label": "16:9 (Widescreen)"
+              },
+              {
+                "value": "21:9 (Ultrawide)",
+                "label": "21:9 (Ultrawide)"
+              }
+            ],
+            "default": "1:1 (Square)",
+            "label": "Aspect ratio"
+          },
+          "ff_megapixels_3": {
+            "min": 0.5,
+            "max": 2,
+            "step": 0.25,
+            "default": 1,
+            "label": "Megapixels"
+          }
+        },
+        "ff_strength_model_1": 0.8,
+        "ff_aspect_ratio_2": "1:1 (Square)",
+        "ff_megapixels_3": 1,
+        "reclaimVramBeforeSampling": true,
+        "reclaimVramBeforeDecode": true,
+        "requirements": {
+          "minVramGB": 16,
+          "recommendedVramGB": 24,
+          "sizeGB": 19.46
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "krea2_turbo_int8_convrot.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/diffusion_models/krea2_turbo_int8_convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_fp8_scaled.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/text_encoders/qwen3vl_4b_fp8_scaled.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "qwen_image_vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/vae/qwen_image_vae.safetensors"
+          },
+          {
+            "dir": "loras",
+            "filename": "krea2_neondrip.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/loras/krea2_neondrip.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/diffusion_models/krea2_turbo_int8_convrot.safetensors": 13492686496,
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/text_encoders/qwen3vl_4b_fp8_scaled.safetensors": 5242467968,
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/vae/qwen_image_vae.safetensors": 253806246,
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/loras/krea2_neondrip.safetensors": 469291992
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/diffusion_models/krea2_turbo_int8_convrot.safetensors": "8e4eeda70dd5037ab1ba2bef6b417f9f901e26093117cf397f741fc1fdaaf3f1",
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/text_encoders/qwen3vl_4b_fp8_scaled.safetensors": "54bd5144df0bbc25dd6ccadfcb826b521445a1b06ae5a42570bdd2974ca87094",
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/vae/qwen_image_vae.safetensors": "a70580f0213e67967ee9c95f05bb400e8fb08307e017a924bf3441223e023d1f",
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/loras/krea2_neondrip.safetensors": "a779c14435949eabae9ce0bface4320cad6672ef3547e8489107e3498d65e871"
+        }
+      }
+    },
+    {
+      "id": "styles--rainy-window-style",
+      "name": "Styles — Rainy window",
+      "description": "Text to image in one of Krea's nine official looks: watercolor, ink wash, retro anime, tarot and more.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/styles--rainy-window-style.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Styles",
+        "negativePrompt": "",
+        "controls": {
+          "ff_strength_model_1": {
+            "min": 0.3,
+            "max": 1.2,
+            "step": 0.05,
+            "default": 0.8,
+            "label": "Style strength"
+          },
+          "ff_aspect_ratio_2": {
+            "kind": "choice",
+            "options": [
+              {
+                "value": "1:1 (Square)",
+                "label": "1:1 (Square)"
+              },
+              {
+                "value": "2:3 (Portrait Photo)",
+                "label": "2:3 (Portrait Photo)"
+              },
+              {
+                "value": "3:2 (Photo)",
+                "label": "3:2 (Photo)"
+              },
+              {
+                "value": "3:4 (Portrait Standard)",
+                "label": "3:4 (Portrait Standard)"
+              },
+              {
+                "value": "4:3 (Standard)",
+                "label": "4:3 (Standard)"
+              },
+              {
+                "value": "9:16 (Portrait Widescreen)",
+                "label": "9:16 (Portrait Widescreen)"
+              },
+              {
+                "value": "16:9 (Widescreen)",
+                "label": "16:9 (Widescreen)"
+              },
+              {
+                "value": "21:9 (Ultrawide)",
+                "label": "21:9 (Ultrawide)"
+              }
+            ],
+            "default": "1:1 (Square)",
+            "label": "Aspect ratio"
+          },
+          "ff_megapixels_3": {
+            "min": 0.5,
+            "max": 2,
+            "step": 0.25,
+            "default": 1,
+            "label": "Megapixels"
+          }
+        },
+        "ff_strength_model_1": 0.8,
+        "ff_aspect_ratio_2": "1:1 (Square)",
+        "ff_megapixels_3": 1,
+        "reclaimVramBeforeSampling": true,
+        "reclaimVramBeforeDecode": true,
+        "requirements": {
+          "minVramGB": 16,
+          "recommendedVramGB": 24,
+          "sizeGB": 19.46
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "krea2_turbo_int8_convrot.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/diffusion_models/krea2_turbo_int8_convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_fp8_scaled.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/text_encoders/qwen3vl_4b_fp8_scaled.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "qwen_image_vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/vae/qwen_image_vae.safetensors"
+          },
+          {
+            "dir": "loras",
+            "filename": "krea2_rainywindow.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/loras/krea2_rainywindow.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/diffusion_models/krea2_turbo_int8_convrot.safetensors": 13492686496,
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/text_encoders/qwen3vl_4b_fp8_scaled.safetensors": 5242467968,
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/vae/qwen_image_vae.safetensors": 253806246,
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/loras/krea2_rainywindow.safetensors": 469291992
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/diffusion_models/krea2_turbo_int8_convrot.safetensors": "8e4eeda70dd5037ab1ba2bef6b417f9f901e26093117cf397f741fc1fdaaf3f1",
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/text_encoders/qwen3vl_4b_fp8_scaled.safetensors": "54bd5144df0bbc25dd6ccadfcb826b521445a1b06ae5a42570bdd2974ca87094",
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/vae/qwen_image_vae.safetensors": "a70580f0213e67967ee9c95f05bb400e8fb08307e017a924bf3441223e023d1f",
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/loras/krea2_rainywindow.safetensors": "7063a6f15ec6112ad3c06d79097b2a30a3ea7d9072821cb36021010d55989fe5"
+        }
+      }
+    },
+    {
+      "id": "styles--purple-retro-anime-style",
+      "name": "Styles — Retro anime",
+      "description": "Text to image in one of Krea's nine official looks: watercolor, ink wash, retro anime, tarot and more.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/styles--purple-retro-anime-style.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Styles",
+        "negativePrompt": "",
+        "controls": {
+          "ff_strength_model_1": {
+            "min": 0.3,
+            "max": 1.2,
+            "step": 0.05,
+            "default": 0.8,
+            "label": "Style strength"
+          },
+          "ff_aspect_ratio_2": {
+            "kind": "choice",
+            "options": [
+              {
+                "value": "1:1 (Square)",
+                "label": "1:1 (Square)"
+              },
+              {
+                "value": "2:3 (Portrait Photo)",
+                "label": "2:3 (Portrait Photo)"
+              },
+              {
+                "value": "3:2 (Photo)",
+                "label": "3:2 (Photo)"
+              },
+              {
+                "value": "3:4 (Portrait Standard)",
+                "label": "3:4 (Portrait Standard)"
+              },
+              {
+                "value": "4:3 (Standard)",
+                "label": "4:3 (Standard)"
+              },
+              {
+                "value": "9:16 (Portrait Widescreen)",
+                "label": "9:16 (Portrait Widescreen)"
+              },
+              {
+                "value": "16:9 (Widescreen)",
+                "label": "16:9 (Widescreen)"
+              },
+              {
+                "value": "21:9 (Ultrawide)",
+                "label": "21:9 (Ultrawide)"
+              }
+            ],
+            "default": "1:1 (Square)",
+            "label": "Aspect ratio"
+          },
+          "ff_megapixels_3": {
+            "min": 0.5,
+            "max": 2,
+            "step": 0.25,
+            "default": 1,
+            "label": "Megapixels"
+          }
+        },
+        "ff_strength_model_1": 0.8,
+        "ff_aspect_ratio_2": "1:1 (Square)",
+        "ff_megapixels_3": 1,
+        "reclaimVramBeforeSampling": true,
+        "reclaimVramBeforeDecode": true,
+        "requirements": {
+          "minVramGB": 16,
+          "recommendedVramGB": 24,
+          "sizeGB": 19.46
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "krea2_turbo_int8_convrot.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/diffusion_models/krea2_turbo_int8_convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_fp8_scaled.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/text_encoders/qwen3vl_4b_fp8_scaled.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "qwen_image_vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/vae/qwen_image_vae.safetensors"
+          },
+          {
+            "dir": "loras",
+            "filename": "krea2_retroanime.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/loras/krea2_retroanime.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/diffusion_models/krea2_turbo_int8_convrot.safetensors": 13492686496,
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/text_encoders/qwen3vl_4b_fp8_scaled.safetensors": 5242467968,
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/vae/qwen_image_vae.safetensors": 253806246,
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/loras/krea2_retroanime.safetensors": 469291992
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/diffusion_models/krea2_turbo_int8_convrot.safetensors": "8e4eeda70dd5037ab1ba2bef6b417f9f901e26093117cf397f741fc1fdaaf3f1",
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/text_encoders/qwen3vl_4b_fp8_scaled.safetensors": "54bd5144df0bbc25dd6ccadfcb826b521445a1b06ae5a42570bdd2974ca87094",
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/vae/qwen_image_vae.safetensors": "a70580f0213e67967ee9c95f05bb400e8fb08307e017a924bf3441223e023d1f",
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/loras/krea2_retroanime.safetensors": "ca42107783d9e517c5d62cb9a9db9ab2ba4887d90e9dad97a9d1a7fe6ff14c56"
+        }
+      }
+    },
+    {
+      "id": "styles--ethereal-motion-blur-style",
+      "name": "Styles — Sunset blur",
+      "description": "Text to image in one of Krea's nine official looks: watercolor, ink wash, retro anime, tarot and more.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/styles--ethereal-motion-blur-style.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Styles",
+        "negativePrompt": "",
+        "controls": {
+          "ff_strength_model_1": {
+            "min": 0.3,
+            "max": 1.2,
+            "step": 0.05,
+            "default": 0.8,
+            "label": "Style strength"
+          },
+          "ff_aspect_ratio_2": {
+            "kind": "choice",
+            "options": [
+              {
+                "value": "1:1 (Square)",
+                "label": "1:1 (Square)"
+              },
+              {
+                "value": "2:3 (Portrait Photo)",
+                "label": "2:3 (Portrait Photo)"
+              },
+              {
+                "value": "3:2 (Photo)",
+                "label": "3:2 (Photo)"
+              },
+              {
+                "value": "3:4 (Portrait Standard)",
+                "label": "3:4 (Portrait Standard)"
+              },
+              {
+                "value": "4:3 (Standard)",
+                "label": "4:3 (Standard)"
+              },
+              {
+                "value": "9:16 (Portrait Widescreen)",
+                "label": "9:16 (Portrait Widescreen)"
+              },
+              {
+                "value": "16:9 (Widescreen)",
+                "label": "16:9 (Widescreen)"
+              },
+              {
+                "value": "21:9 (Ultrawide)",
+                "label": "21:9 (Ultrawide)"
+              }
+            ],
+            "default": "1:1 (Square)",
+            "label": "Aspect ratio"
+          },
+          "ff_megapixels_3": {
+            "min": 0.5,
+            "max": 2,
+            "step": 0.25,
+            "default": 1,
+            "label": "Megapixels"
+          }
+        },
+        "ff_strength_model_1": 0.8,
+        "ff_aspect_ratio_2": "1:1 (Square)",
+        "ff_megapixels_3": 1,
+        "reclaimVramBeforeSampling": true,
+        "reclaimVramBeforeDecode": true,
+        "requirements": {
+          "minVramGB": 16,
+          "recommendedVramGB": 24,
+          "sizeGB": 19.46
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "krea2_turbo_int8_convrot.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/diffusion_models/krea2_turbo_int8_convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_fp8_scaled.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/text_encoders/qwen3vl_4b_fp8_scaled.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "qwen_image_vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/vae/qwen_image_vae.safetensors"
+          },
+          {
+            "dir": "loras",
+            "filename": "krea2_sunsetblur.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/loras/krea2_sunsetblur.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/diffusion_models/krea2_turbo_int8_convrot.safetensors": 13492686496,
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/text_encoders/qwen3vl_4b_fp8_scaled.safetensors": 5242467968,
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/vae/qwen_image_vae.safetensors": 253806246,
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/loras/krea2_sunsetblur.safetensors": 469291992
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/diffusion_models/krea2_turbo_int8_convrot.safetensors": "8e4eeda70dd5037ab1ba2bef6b417f9f901e26093117cf397f741fc1fdaaf3f1",
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/text_encoders/qwen3vl_4b_fp8_scaled.safetensors": "54bd5144df0bbc25dd6ccadfcb826b521445a1b06ae5a42570bdd2974ca87094",
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/vae/qwen_image_vae.safetensors": "a70580f0213e67967ee9c95f05bb400e8fb08307e017a924bf3441223e023d1f",
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/loras/krea2_sunsetblur.safetensors": "194abdd531ca190d32799f26ab5bab634aa5ba3f07b7a60ffb282657db8bf3a0"
+        }
+      }
+    },
+    {
+      "id": "styles--vintage-tarot-style",
+      "name": "Styles — Vintage tarot",
+      "description": "Text to image in one of Krea's nine official looks: watercolor, ink wash, retro anime, tarot and more.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/styles--vintage-tarot-style.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Styles",
+        "negativePrompt": "",
+        "controls": {
+          "ff_strength_model_1": {
+            "min": 0.3,
+            "max": 1.2,
+            "step": 0.05,
+            "default": 0.8,
+            "label": "Style strength"
+          },
+          "ff_aspect_ratio_2": {
+            "kind": "choice",
+            "options": [
+              {
+                "value": "1:1 (Square)",
+                "label": "1:1 (Square)"
+              },
+              {
+                "value": "2:3 (Portrait Photo)",
+                "label": "2:3 (Portrait Photo)"
+              },
+              {
+                "value": "3:2 (Photo)",
+                "label": "3:2 (Photo)"
+              },
+              {
+                "value": "3:4 (Portrait Standard)",
+                "label": "3:4 (Portrait Standard)"
+              },
+              {
+                "value": "4:3 (Standard)",
+                "label": "4:3 (Standard)"
+              },
+              {
+                "value": "9:16 (Portrait Widescreen)",
+                "label": "9:16 (Portrait Widescreen)"
+              },
+              {
+                "value": "16:9 (Widescreen)",
+                "label": "16:9 (Widescreen)"
+              },
+              {
+                "value": "21:9 (Ultrawide)",
+                "label": "21:9 (Ultrawide)"
+              }
+            ],
+            "default": "1:1 (Square)",
+            "label": "Aspect ratio"
+          },
+          "ff_megapixels_3": {
+            "min": 0.5,
+            "max": 2,
+            "step": 0.25,
+            "default": 1,
+            "label": "Megapixels"
+          }
+        },
+        "ff_strength_model_1": 0.8,
+        "ff_aspect_ratio_2": "1:1 (Square)",
+        "ff_megapixels_3": 1,
+        "reclaimVramBeforeSampling": true,
+        "reclaimVramBeforeDecode": true,
+        "requirements": {
+          "minVramGB": 16,
+          "recommendedVramGB": 24,
+          "sizeGB": 19.46
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "krea2_turbo_int8_convrot.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/diffusion_models/krea2_turbo_int8_convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_fp8_scaled.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/text_encoders/qwen3vl_4b_fp8_scaled.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "qwen_image_vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/vae/qwen_image_vae.safetensors"
+          },
+          {
+            "dir": "loras",
+            "filename": "krea2_vintagetarot.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/loras/krea2_vintagetarot.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/diffusion_models/krea2_turbo_int8_convrot.safetensors": 13492686496,
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/text_encoders/qwen3vl_4b_fp8_scaled.safetensors": 5242467968,
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/vae/qwen_image_vae.safetensors": 253806246,
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/loras/krea2_vintagetarot.safetensors": 469291992
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/diffusion_models/krea2_turbo_int8_convrot.safetensors": "8e4eeda70dd5037ab1ba2bef6b417f9f901e26093117cf397f741fc1fdaaf3f1",
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/text_encoders/qwen3vl_4b_fp8_scaled.safetensors": "54bd5144df0bbc25dd6ccadfcb826b521445a1b06ae5a42570bdd2974ca87094",
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/vae/qwen_image_vae.safetensors": "a70580f0213e67967ee9c95f05bb400e8fb08307e017a924bf3441223e023d1f",
+          "https://huggingface.co/Comfy-Org/Krea-2/resolve/588feaf955b08b9ac4723eeb751752ab045dba71/loras/krea2_vintagetarot.safetensors": "8cca96c56658fb3ac5269f9ef2245bd07cbf1b7a189f517c8763470bb1385f9f"
+        }
+      }
+    }
+  ]
+}

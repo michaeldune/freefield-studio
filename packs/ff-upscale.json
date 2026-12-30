@@ -1,0 +1,348 @@
+{
+  "schemaVersion": 1,
+  "id": "ff-upscale",
+  "name": "Freefield Enhance & Utilities",
+  "version": "1.0.0",
+  "author": "Freefield / Magnavex",
+  "description": "Converted Freefield workflows for Freefield Enhance & Utilities.",
+  "presets": [
+    {
+      "id": "depth-map",
+      "name": "Depth Map",
+      "description": "A depth map (or a normal map) of any photo, from MoGe-2's geometry estimate.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/depth-map.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Depth Map",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_output_1": {
+            "kind": "choice",
+            "options": [
+              {
+                "value": "depth_colored",
+                "label": "depth_colored"
+              },
+              {
+                "value": "depth",
+                "label": "depth"
+              },
+              {
+                "value": "normal_opengl",
+                "label": "normal_opengl"
+              },
+              {
+                "value": "normal_directx",
+                "label": "normal_directx"
+              }
+            ],
+            "default": "depth_colored",
+            "label": "Map"
+          },
+          "ff_resolution_level_2": {
+            "min": 0,
+            "max": 9,
+            "step": 1,
+            "default": 2,
+            "label": "Detail"
+          }
+        },
+        "ff_output_1": "depth_colored",
+        "ff_resolution_level_2": 2,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 0.66
+        },
+        "extraModels": [
+          {
+            "dir": "geometry_estimation",
+            "filename": "moge_2_vitl_normal_fp16.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/MoGe/resolve/1484985258ba7ef45c314144fcf0e90924ffbf44/geometry_estimation/moge_2_vitl_normal_fp16.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Comfy-Org/MoGe/resolve/1484985258ba7ef45c314144fcf0e90924ffbf44/geometry_estimation/moge_2_vitl_normal_fp16.safetensors": 661859924
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/MoGe/resolve/1484985258ba7ef45c314144fcf0e90924ffbf44/geometry_estimation/moge_2_vitl_normal_fp16.safetensors": "cb1a692d03235671e959e81360d7b4d9f44aefadb1f852d6ca6aa17799d5e31f"
+        }
+      }
+    },
+    {
+      "id": "remove-bg",
+      "name": "Remove Background",
+      "description": "Cuts out the subject with BiRefNet and returns a PNG with transparency.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/remove-bg.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Remove Background",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 0.44
+        },
+        "extraModels": [
+          {
+            "dir": "background_removal",
+            "filename": "birefnet.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/BiRefNet/resolve/884af709e9b795d89dafbf97f29c8d6a2386f5c6/background_removal/birefnet.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Comfy-Org/BiRefNet/resolve/884af709e9b795d89dafbf97f29c8d6a2386f5c6/background_removal/birefnet.safetensors": 444473596
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/BiRefNet/resolve/884af709e9b795d89dafbf97f29c8d6a2386f5c6/background_removal/birefnet.safetensors": "9ab37426bf4de0567af6b5d21b16151357149139362e6e8992021b8ce356a154"
+        }
+      }
+    },
+    {
+      "id": "smooth",
+      "name": "Smooth & Slow-mo",
+      "description": "Adds in-between frames with FILM: smoother motion at the same length, or real slow motion.",
+      "template": "plain",
+      "enabled": true,
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/smooth.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Smooth & Slow-mo",
+        "negativePrompt": "",
+        "acceptsReferenceVideos": {
+          "min": 1,
+          "max": 1,
+          "soundtrack": false
+        },
+        "controls": {
+          "ff_value_1": {
+            "min": 2,
+            "max": 8,
+            "step": 1,
+            "default": 2,
+            "label": "Frames between frames"
+          },
+          "ff_value_2": {
+            "type": "boolean",
+            "default": true,
+            "label": "Result"
+          }
+        },
+        "ff_value_1": 2,
+        "ff_value_2": true,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 0.07
+        },
+        "extraModels": [
+          {
+            "dir": "frame_interpolation",
+            "filename": "film_net_fp16.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/frame_interpolation/resolve/aa7009be4d1471ea0bac91d6fe4d7e4b637cbbfc/frame_interpolation/film_net_fp16.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Comfy-Org/frame_interpolation/resolve/aa7009be4d1471ea0bac91d6fe4d7e4b637cbbfc/frame_interpolation/film_net_fp16.safetensors": 68882302
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/frame_interpolation/resolve/aa7009be4d1471ea0bac91d6fe4d7e4b637cbbfc/frame_interpolation/film_net_fp16.safetensors": "f226e51375dc839d4b40e5c3d63da560dd1ea1c962364ec78f5adf2d05db05c0"
+        }
+      }
+    },
+    {
+      "id": "upscale",
+      "name": "Upscale Image",
+      "description": "SeedVR2 restores detail while enlarging 2× or 4×.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/upscale.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Upscale Image",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_resize_type_multiplier_1": {
+            "min": 2,
+            "max": 4,
+            "step": 1,
+            "default": 4,
+            "label": "Scale"
+          }
+        },
+        "ff_resize_type_multiplier_1": 4,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 3.96
+        },
+        "extraModels": [
+          {
+            "dir": "vae",
+            "filename": "seedvr2_ema_vae_fp16.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/SeedVR2/resolve/a31b4bb015e3c4c5e0f518cfbe071c808e3929ce/vae/seedvr2_ema_vae_fp16.safetensors"
+          },
+          {
+            "dir": "diffusion_models",
+            "filename": "seedvr2_3b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/SeedVR2/resolve/a31b4bb015e3c4c5e0f518cfbe071c808e3929ce/diffusion_models/seedvr2_3b_int8_convrot.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Comfy-Org/SeedVR2/resolve/a31b4bb015e3c4c5e0f518cfbe071c808e3929ce/vae/seedvr2_ema_vae_fp16.safetensors": 501324814,
+          "https://huggingface.co/Comfy-Org/SeedVR2/resolve/a31b4bb015e3c4c5e0f518cfbe071c808e3929ce/diffusion_models/seedvr2_3b_int8_convrot.safetensors": 3458259704
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/SeedVR2/resolve/a31b4bb015e3c4c5e0f518cfbe071c808e3929ce/vae/seedvr2_ema_vae_fp16.safetensors": "20678548f420d98d26f11442d3528f8b8c94e57ee046ef93dbb7633da8612ca1",
+          "https://huggingface.co/Comfy-Org/SeedVR2/resolve/a31b4bb015e3c4c5e0f518cfbe071c808e3929ce/diffusion_models/seedvr2_3b_int8_convrot.safetensors": "c3dec8bcc5916843a8a858572970597462e1f2dc598d6dfd818f6cd40f53a157"
+        }
+      }
+    },
+    {
+      "id": "upscale-video",
+      "name": "Upscale Video",
+      "description": "SeedVR2 restores and doubles the resolution of a clip.",
+      "template": "plain",
+      "enabled": true,
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/upscale-video.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Upscale Video",
+        "negativePrompt": "",
+        "acceptsReferenceVideos": {
+          "min": 1,
+          "max": 1,
+          "soundtrack": false
+        },
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 3.96
+        },
+        "extraModels": [
+          {
+            "dir": "vae",
+            "filename": "seedvr2_ema_vae_fp16.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/SeedVR2/resolve/a31b4bb015e3c4c5e0f518cfbe071c808e3929ce/vae/seedvr2_ema_vae_fp16.safetensors"
+          },
+          {
+            "dir": "diffusion_models",
+            "filename": "seedvr2_3b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/SeedVR2/resolve/a31b4bb015e3c4c5e0f518cfbe071c808e3929ce/diffusion_models/seedvr2_3b_int8_convrot.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Comfy-Org/SeedVR2/resolve/a31b4bb015e3c4c5e0f518cfbe071c808e3929ce/vae/seedvr2_ema_vae_fp16.safetensors": 501324814,
+          "https://huggingface.co/Comfy-Org/SeedVR2/resolve/a31b4bb015e3c4c5e0f518cfbe071c808e3929ce/diffusion_models/seedvr2_3b_int8_convrot.safetensors": 3458259704
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/SeedVR2/resolve/a31b4bb015e3c4c5e0f518cfbe071c808e3929ce/vae/seedvr2_ema_vae_fp16.safetensors": "20678548f420d98d26f11442d3528f8b8c94e57ee046ef93dbb7633da8612ca1",
+          "https://huggingface.co/Comfy-Org/SeedVR2/resolve/a31b4bb015e3c4c5e0f518cfbe071c808e3929ce/diffusion_models/seedvr2_3b_int8_convrot.safetensors": "c3dec8bcc5916843a8a858572970597462e1f2dc598d6dfd818f6cd40f53a157"
+        }
+      }
+    },
+    {
+      "id": "video-remove-bg",
+      "name": "Video Background Remover",
+      "description": "Cuts the subject out of every frame of a clip with BiRefNet: the clip over a solid color, with its sound, and the matte for compositing.",
+      "template": "plain",
+      "enabled": true,
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/video-remove-bg.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Video Background Remover",
+        "negativePrompt": "",
+        "acceptsReferenceVideos": {
+          "min": 1,
+          "max": 1,
+          "soundtrack": false
+        },
+        "controls": {
+          "ff_color_1": {
+            "min": 0,
+            "max": 16777215,
+            "step": 1,
+            "default": 45376,
+            "label": "Background"
+          },
+          "ff_duration_2": {
+            "min": 1,
+            "max": 20,
+            "step": 1,
+            "default": 10,
+            "label": "Seconds to process"
+          }
+        },
+        "ff_color_1": 45376,
+        "ff_duration_2": 10,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 0.44
+        },
+        "extraModels": [
+          {
+            "dir": "background_removal",
+            "filename": "birefnet.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/BiRefNet/resolve/884af709e9b795d89dafbf97f29c8d6a2386f5c6/background_removal/birefnet.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Comfy-Org/BiRefNet/resolve/884af709e9b795d89dafbf97f29c8d6a2386f5c6/background_removal/birefnet.safetensors": 444473596
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/BiRefNet/resolve/884af709e9b795d89dafbf97f29c8d6a2386f5c6/background_removal/birefnet.safetensors": "9ab37426bf4de0567af6b5d21b16151357149139362e6e8992021b8ce356a154"
+        }
+      }
+    }
+  ]
+}

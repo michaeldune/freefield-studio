@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "id": "ff-image-other",
+  "name": "Freefield Image (Z-Image & MOSS)",
+  "version": "1.0.0",
+  "author": "Freefield / Magnavex",
+  "description": "Converted Freefield workflows for Freefield Image (Z-Image & MOSS).",
+  "presets": [
+    {
+      "id": "moss-image",
+      "name": "Layout Image",
+      "description": "Text to image with MOSS-Image (Apache-2.0); also takes a layout JSON that places each text and object in its own box.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/moss-image.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Layout Image",
+        "negativePrompt": "",
+        "controls": {
+          "ff_width_1": {
+            "min": 768,
+            "max": 1536,
+            "step": 1,
+            "default": 1024,
+            "label": "Width"
+          },
+          "ff_height_2": {
+            "min": 768,
+            "max": 1536,
+            "step": 1,
+            "default": 1024,
+            "label": "Height"
+          },
+          "ff_steps_3": {
+            "min": 20,
+            "max": 60,
+            "step": 1,
+            "default": 25,
+            "label": "Steps"
+          }
+        },
+        "ff_width_1": 1024,
+        "ff_height_2": 1024,
+        "ff_steps_3": 25,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 12,
+          "recommendedVramGB": 16,
+          "sizeGB": 13.01
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "moss_image_sft_int8_convrot.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/MOSS-Image/resolve/2929efe3cdd506c0a430bcfca70a9a8d805cc095/diffusion_models/moss_image_sft_int8_convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3.5_9b_w4a8_gptq.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/MOSS-Image/resolve/2929efe3cdd506c0a430bcfca70a9a8d805cc095/text_encoders/qwen3.5_9b_w4a8_gptq.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae_small.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/MOSS-Image/resolve/2929efe3cdd506c0a430bcfca70a9a8d805cc095/vae/flux2-vae_small.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Comfy-Org/MOSS-Image/resolve/2929efe3cdd506c0a430bcfca70a9a8d805cc095/diffusion_models/moss_image_sft_int8_convrot.safetensors": 5413698958,
+          "https://huggingface.co/Comfy-Org/MOSS-Image/resolve/2929efe3cdd506c0a430bcfca70a9a8d805cc095/text_encoders/qwen3.5_9b_w4a8_gptq.safetensors": 7343591088,
+          "https://huggingface.co/Comfy-Org/MOSS-Image/resolve/2929efe3cdd506c0a430bcfca70a9a8d805cc095/vae/flux2-vae_small.safetensors": 249521340
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/MOSS-Image/resolve/2929efe3cdd506c0a430bcfca70a9a8d805cc095/diffusion_models/moss_image_sft_int8_convrot.safetensors": "b4d1475bc7eeffd7b809e82ea13a1fba1fb85c4e18365af3813722faa5c0fe4f",
+          "https://huggingface.co/Comfy-Org/MOSS-Image/resolve/2929efe3cdd506c0a430bcfca70a9a8d805cc095/text_encoders/qwen3.5_9b_w4a8_gptq.safetensors": "4cc6a1543ad2061806da46f35f90cadb4801dcba246c44782cf42ec0feb6407c",
+          "https://huggingface.co/Comfy-Org/MOSS-Image/resolve/2929efe3cdd506c0a430bcfca70a9a8d805cc095/vae/flux2-vae_small.safetensors": "d8d52ba036475f5fb07c8b435e176d3d97ebfa82f0d1a1c317f9cc1e25bd013b"
+        }
+      }
+    },
+    {
+      "id": "z-image",
+      "name": "Z-Image Turbo",
+      "description": "Fast text to image with Z-Image Turbo, 8 steps; the lab makes its reference photos with it.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/z-image.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Z-Image Turbo",
+        "negativePrompt": "",
+        "controls": {
+          "ff_width_1": {
+            "min": 768,
+            "max": 1536,
+            "step": 1,
+            "default": 1024,
+            "label": "Width"
+          },
+          "ff_height_2": {
+            "min": 768,
+            "max": 1536,
+            "step": 1,
+            "default": 1024,
+            "label": "Height"
+          },
+          "ff_steps_3": {
+            "min": 4,
+            "max": 16,
+            "step": 1,
+            "default": 8,
+            "label": "Steps"
+          }
+        },
+        "ff_width_1": 1024,
+        "ff_height_2": 1024,
+        "ff_steps_3": 8,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 12,
+          "recommendedVramGB": 16,
+          "sizeGB": 12.17
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "z_image_turbo_int8_convrot.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/6fc90a3b1b653e935a0d175e260736de25b84df5/split_files/diffusion_models/z_image_turbo_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "ae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/6fc90a3b1b653e935a0d175e260736de25b84df5/split_files/vae/ae.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen_3_4b_fp8_mixed.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/6fc90a3b1b653e935a0d175e260736de25b84df5/split_files/text_encoders/qwen_3_4b_fp8_mixed.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/6fc90a3b1b653e935a0d175e260736de25b84df5/split_files/diffusion_models/z_image_turbo_int8_convrot.safetensors": 6201001296,
+          "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/6fc90a3b1b653e935a0d175e260736de25b84df5/split_files/vae/ae.safetensors": 335304388,
+          "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/6fc90a3b1b653e935a0d175e260736de25b84df5/split_files/text_encoders/qwen_3_4b_fp8_mixed.safetensors": 5631994051
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/6fc90a3b1b653e935a0d175e260736de25b84df5/split_files/diffusion_models/z_image_turbo_int8_convrot.safetensors": "be517ebd47c912a5626a588e1aeea43e6be4a43c0cdcd2b48a2a780d9f358635",
+          "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/6fc90a3b1b653e935a0d175e260736de25b84df5/split_files/vae/ae.safetensors": "afc8e28272cd15db3919bacdb6918ce9c1ed22e96cb12c4d5ed0fba823529e38",
+          "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/6fc90a3b1b653e935a0d175e260736de25b84df5/split_files/text_encoders/qwen_3_4b_fp8_mixed.safetensors": "72450b19758172c5a7273cf7de729d1c17e7f434a104a00167624cba94f68f15"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,3961 @@
+{
+  "schemaVersion": 1,
+  "id": "ff-image-flux3",
+  "name": "Freefield Image (FLUX 3 Klein)",
+  "version": "1.0.0",
+  "author": "Freefield / Magnavex",
+  "description": "Converted Freefield workflows for Freefield Image (FLUX 3 Klein).",
+  "presets": [
+    {
+      "id": "ai-influencer",
+      "name": "AI Influencer",
+      "description": "Build a made-up influencer trait by trait: type, body, hair, face, style and scene (FLUX 3 Klein).",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/ai-influencer.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "AI Influencer",
+        "negativePrompt": "",
+        "controls": {
+          "ff_width_1": {
+            "min": 768,
+            "max": 1536,
+            "step": 1,
+            "default": 1024,
+            "label": "Aspect ratio"
+          },
+          "ff_height_2": {
+            "min": 640,
+            "max": 1344,
+            "step": 1,
+            "default": 1024,
+            "label": "Aspect ratio"
+          },
+          "ff_scale_by_3": {
+            "min": 1,
+            "max": 2,
+            "step": 0.05,
+            "default": 1,
+            "label": "Resolution"
+          },
+          "ff_steps_4": {
+            "min": 8,
+            "max": 24,
+            "step": 1,
+            "default": 15,
+            "label": "Steps"
+          }
+        },
+        "ff_width_1": 1024,
+        "ff_height_2": 1024,
+        "ff_scale_by_3": 1,
+        "ff_steps_4": 15,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "ai-influencer-photo",
+      "name": "AI Influencer · Your Photo",
+      "description": "Your own face as the influencer: change hair, style, extras and scene, the face stays (FLUX 3 Klein, one reference).",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/ai-influencer-photo.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "AI Influencer · Your Photo",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "billboard",
+      "name": "Billboard",
+      "description": "Your photo on a giant lit billboard over a city street.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/billboard.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Billboard",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "breakdown",
+      "name": "Breakdown",
+      "description": "The subject of your photo taken apart into labeled components, knolling style.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/breakdown.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Breakdown",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "brick-toy",
+      "name": "Brick Toy",
+      "description": "The subject of your photo rebuilt from interlocking plastic bricks.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/brick-toy.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Brick Toy",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "burning-sunset",
+      "name": "Burning Sunset",
+      "description": "Your scene under a blazing sunset sky.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/burning-sunset.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Burning Sunset",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "cafe-60s",
+      "name": "60s Cafe",
+      "description": "You in a 1960s cafe: period clothes, chrome counter, film grain.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/cafe-60s.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "60s Cafe",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "character",
+      "name": "Consistent Character",
+      "description": "Puts the person from your reference photo into a new scene and keeps their look (FLUX 3 Image Klein).",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/character.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Consistent Character",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "character-3",
+      "name": "Character (3 Photos)",
+      "description": "The person from three of your photos in a new scene: more angles of one face keep the likeness closer (FLUX 3 Image Klein).",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/character-3.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Character (3 Photos)",
+        "negativePrompt": "",
+        "acceptsReferenceImages": {
+          "min": 3,
+          "max": 3,
+          "slotLabels": [
+            "Photo 1",
+            "Photo 2",
+            "Photo 3"
+          ]
+        },
+        "controls": {
+          "ff_width_1": {
+            "min": 768,
+            "max": 1536,
+            "step": 1,
+            "default": 1024,
+            "label": "Aspect ratio"
+          },
+          "ff_height_2": {
+            "min": 640,
+            "max": 1344,
+            "step": 1,
+            "default": 1024,
+            "label": "Aspect ratio"
+          },
+          "ff_scale_by_3": {
+            "min": 1,
+            "max": 2,
+            "step": 0.05,
+            "default": 1,
+            "label": "Resolution"
+          },
+          "ff_steps_4": {
+            "min": 8,
+            "max": 30,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_width_1": 1024,
+        "ff_height_2": 1024,
+        "ff_scale_by_3": 1,
+        "ff_steps_4": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "character-swap",
+      "name": "Character Swap",
+      "description": "Replaces the person in a scene with the person from a second photo.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/character-swap.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Character Swap",
+        "negativePrompt": "",
+        "acceptsReferenceImages": {
+          "min": 2,
+          "max": 2,
+          "slotLabels": [
+            "Scene photo",
+            "Photo of the new person"
+          ]
+        },
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "cinema-studio",
+      "name": "Cinema Studio",
+      "description": "Pick genre, era, camera body, lens, focal length, aperture, lighting and color palette; they become part of the prompt.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/cinema-studio.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Cinema Studio",
+        "negativePrompt": "",
+        "controls": {
+          "ff_width_1": {
+            "min": 768,
+            "max": 1536,
+            "step": 1,
+            "default": 1344,
+            "label": "Aspect ratio"
+          },
+          "ff_height_2": {
+            "min": 640,
+            "max": 1344,
+            "step": 1,
+            "default": 768,
+            "label": "Aspect ratio"
+          },
+          "ff_scale_by_3": {
+            "min": 1,
+            "max": 2,
+            "step": 0.05,
+            "default": 1,
+            "label": "Resolution"
+          }
+        },
+        "ff_width_1": 1344,
+        "ff_height_2": 768,
+        "ff_scale_by_3": 1,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "color-grade",
+      "name": "Color Grade",
+      "description": "Six color grades for a photo: teal and orange, vintage film, noir, pastel, B&W, golden hour.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/color-grade.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Color Grade",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "comic-book",
+      "name": "Comic Book",
+      "description": "Your photo as a comic book panel: ink lines, halftone, a caption box.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/comic-book.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Comic Book",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "commercial-faces",
+      "name": "Commercial Faces",
+      "description": "Campaign portraits of you: skincare, corporate, sportswear or editorial.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/commercial-faces.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Commercial Faces",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "create-image",
+      "name": "Create Image",
+      "description": "Text to image with FLUX 3 Image Klein: aspect ratio, 1K to 2K, a photographic look, and a 9B upsampler that can expand your prompt.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/create-image.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Create Image",
+        "negativePrompt": "",
+        "controls": {
+          "ff_width_1": {
+            "min": 768,
+            "max": 1536,
+            "step": 1,
+            "default": 1024,
+            "label": "Aspect ratio"
+          },
+          "ff_height_2": {
+            "min": 640,
+            "max": 1344,
+            "step": 1,
+            "default": 1024,
+            "label": "Aspect ratio"
+          },
+          "ff_scale_by_3": {
+            "min": 1,
+            "max": 2,
+            "step": 0.05,
+            "default": 1,
+            "label": "Resolution"
+          },
+          "ff_steps_4": {
+            "min": 8,
+            "max": 24,
+            "step": 1,
+            "default": 15,
+            "label": "Steps"
+          }
+        },
+        "ff_width_1": 1024,
+        "ff_height_2": 1024,
+        "ff_scale_by_3": 1,
+        "ff_steps_4": 15,
+        "reclaimVramBeforeSampling": true,
+        "reclaimVramBeforeDecode": true,
+        "requirements": {
+          "minVramGB": 16,
+          "recommendedVramGB": 24,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "edit",
+      "name": "Edit Image",
+      "description": "Describe a change and FLUX 3 Image Klein applies it to your photo.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/edit.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Edit Image",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "edit-text",
+      "name": "Edit Text",
+      "description": "Replaces the text written in an image, keeping the font and perspective.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/edit-text.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Edit Text",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "expand-image",
+      "name": "Expand Image",
+      "description": "Grows a photo past its edges: FLUX 3 Image Klein draws only the new border, so the original stays as it was.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/expand-image.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Expand Image",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_left_1": {
+            "min": 0,
+            "max": 320,
+            "step": 1,
+            "default": 192,
+            "label": "Expand"
+          },
+          "ff_top_2": {
+            "min": 0,
+            "max": 320,
+            "step": 1,
+            "default": 192,
+            "label": "Expand"
+          },
+          "ff_right_3": {
+            "min": 0,
+            "max": 320,
+            "step": 1,
+            "default": 192,
+            "label": "Expand"
+          },
+          "ff_bottom_4": {
+            "min": 0,
+            "max": 320,
+            "step": 1,
+            "default": 192,
+            "label": "Expand"
+          },
+          "ff_x_5": {
+            "min": 0,
+            "max": 320,
+            "step": 1,
+            "default": 192,
+            "label": "Expand"
+          },
+          "ff_y_6": {
+            "min": 0,
+            "max": 320,
+            "step": 1,
+            "default": 192,
+            "label": "Expand"
+          },
+          "ff_steps_7": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_left_1": 192,
+        "ff_top_2": 192,
+        "ff_right_3": 192,
+        "ff_bottom_4": 192,
+        "ff_x_5": 192,
+        "ff_y_6": 192,
+        "ff_steps_7": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "face-swap",
+      "name": "Face Swap",
+      "description": "Puts the face from a second photo onto the first; for faces you own or have permission to use.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/face-swap.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Face Swap",
+        "negativePrompt": "",
+        "acceptsReferenceImages": {
+          "min": 2,
+          "max": 2,
+          "slotLabels": [
+            "Photo to edit",
+            "Photo of the face"
+          ]
+        },
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.03
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          },
+          {
+            "dir": "detection",
+            "filename": "mediapipe_face_fp32.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/mediapipe/resolve/f787efc1ad99492ec7d5b6564c0dd6c48d84ee49/detection/mediapipe_face_fp32.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556,
+          "https://huggingface.co/Comfy-Org/mediapipe/resolve/f787efc1ad99492ec7d5b6564c0dd6c48d84ee49/detection/mediapipe_face_fp32.safetensors": 5423900
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5",
+          "https://huggingface.co/Comfy-Org/mediapipe/resolve/f787efc1ad99492ec7d5b6564c0dd6c48d84ee49/detection/mediapipe_face_fp32.safetensors": "a98c4806081d40eba35102a0f6dc0000c2e1388b72cf24e691703d0605bd888a"
+        }
+      }
+    },
+    {
+      "id": "fashion-factory",
+      "name": "Fashion Factory",
+      "description": "A fashion catalog photo of you wearing a garment from a second photo.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/fashion-factory.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Fashion Factory",
+        "negativePrompt": "",
+        "acceptsReferenceImages": {
+          "min": 2,
+          "max": 2,
+          "slotLabels": [
+            "Your photo",
+            "Garment photo"
+          ]
+        },
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "figure-3d",
+      "name": "3D Figure",
+      "description": "Your photo as a collectible figure in a blister pack on a shelf.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/figure-3d.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "3D Figure",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "fridge-ad",
+      "name": "Fridge Ad",
+      "description": "Your product inside an illuminated display fridge, condensation on the glass.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/fridge-ad.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Fridge Ad",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "game-styles",
+      "name": "Game Styles",
+      "description": "You as a character in 12 kinds of video game, from 16-bit pixel art to voxel worlds.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/game-styles.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Game Styles",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "giallo",
+      "name": "Giallo Horror",
+      "description": "A 1970s Italian giallo film still: red and blue gels, deep shadows, no blood.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/giallo.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Giallo Horror",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "giant-product",
+      "name": "Giant Product",
+      "description": "Your product as a giant monument over a city skyline, people tiny at its base.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/giant-product.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Giant Product",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "glitter-sticker",
+      "name": "Glitter Sticker",
+      "description": "You as a glossy glitter sticker with a white die-cut border.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/glitter-sticker.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Glitter Sticker",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "graffiti-ad",
+      "name": "Graffiti Ad",
+      "description": "Your product as a spray-paint graffiti mural on a brick wall.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/graffiti-ad.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Graffiti Ad",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "headshot",
+      "name": "Studio Headshot",
+      "description": "A professional studio headshot from one selfie: backdrop and outfit of your choice.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/headshot.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Studio Headshot",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "image-effects",
+      "name": "Image Effects",
+      "description": "Ten effects for a photo: glitch, double exposure, neon, sketch, watercolor and more.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/image-effects.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Image Effects",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "inpaint",
+      "name": "Inpaint",
+      "description": "Paint over the part of a photo to change and describe the change; FLUX 3 Image Klein redraws only what you painted.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/inpaint.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Inpaint",
+        "negativePrompt": "",
+        "acceptsReferenceImages": {
+          "min": 2,
+          "max": 2,
+          "slotLabels": [
+            "Photo",
+            "Area to change"
+          ]
+        },
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 30,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "j-magazine",
+      "name": "J-Magazine",
+      "description": "You on the cover of a Japanese fashion magazine.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/j-magazine.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "J-Magazine",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "j-poster",
+      "name": "J-Poster",
+      "description": "A Japanese-style graphic poster of you.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/j-poster.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "J-Poster",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "japanese-show",
+      "name": "Japanese Show",
+      "description": "You on a retro Japanese TV variety show, 4-panel screen.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/japanese-show.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Japanese Show",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "macro-product",
+      "name": "Macro Product",
+      "description": "A macro photograph of one detail of your product: texture, edges and label filling the frame.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/macro-product.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Macro Product",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "macro-scene",
+      "name": "Macro Scene",
+      "description": "An extreme macro close-up of your product in a natural setting: stone, leaves, sand or ice.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/macro-scene.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Macro Scene",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "mascot",
+      "name": "Mascot",
+      "description": "You in a football club mascot costume on the pitch.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/mascot.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Mascot",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "meme",
+      "name": "Meme Generator",
+      "description": "A meme image from a scene and two captions (FLUX 3 Klein).",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/meme.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Meme Generator",
+        "negativePrompt": "",
+        "controls": {
+          "ff_width_1": {
+            "min": 768,
+            "max": 1536,
+            "step": 1,
+            "default": 1024,
+            "label": "Aspect ratio"
+          },
+          "ff_height_2": {
+            "min": 640,
+            "max": 1344,
+            "step": 1,
+            "default": 1024,
+            "label": "Aspect ratio"
+          },
+          "ff_scale_by_3": {
+            "min": 1,
+            "max": 2,
+            "step": 0.05,
+            "default": 1,
+            "label": "Resolution"
+          },
+          "ff_steps_4": {
+            "min": 8,
+            "max": 24,
+            "step": 1,
+            "default": 15,
+            "label": "Steps"
+          }
+        },
+        "ff_width_1": 1024,
+        "ff_height_2": 1024,
+        "ff_scale_by_3": 1,
+        "ff_steps_4": 15,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "micro-beasts",
+      "name": "Micro-Beasts",
+      "description": "You surrounded by tiny cute animals.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/micro-beasts.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Micro-Beasts",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "moodboard",
+      "name": "Moodboard",
+      "description": "Anything you describe, in the look three reference images share: palette, light, texture and mood, like a moodboard (FLUX 3 Image Klein).",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/moodboard.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Moodboard",
+        "negativePrompt": "",
+        "acceptsReferenceImages": {
+          "min": 3,
+          "max": 3,
+          "slotLabels": [
+            "Reference 1",
+            "Reference 2",
+            "Reference 3"
+          ]
+        },
+        "controls": {
+          "ff_width_1": {
+            "min": 768,
+            "max": 1536,
+            "step": 1,
+            "default": 1024,
+            "label": "Aspect ratio"
+          },
+          "ff_height_2": {
+            "min": 640,
+            "max": 1344,
+            "step": 1,
+            "default": 1024,
+            "label": "Aspect ratio"
+          },
+          "ff_scale_by_3": {
+            "min": 1,
+            "max": 2,
+            "step": 0.05,
+            "default": 1,
+            "label": "Resolution"
+          },
+          "ff_steps_4": {
+            "min": 8,
+            "max": 30,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_width_1": 1024,
+        "ff_height_2": 1024,
+        "ff_scale_by_3": 1,
+        "ff_steps_4": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "mural",
+      "name": "Street Mural",
+      "description": "You hand-painted on a large street mural.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/mural.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Street Mural",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "outfit-shot",
+      "name": "Outfit Shot",
+      "description": "A studio fashion shot of a garment on a model from your photo.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/outfit-shot.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Outfit Shot",
+        "negativePrompt": "",
+        "acceptsReferenceImages": {
+          "min": 2,
+          "max": 2,
+          "slotLabels": [
+            "Model photo",
+            "Garment photo"
+          ]
+        },
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "outfit-swap",
+      "name": "Outfit Swap",
+      "description": "Wear the whole outfit of the person in another photo.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/outfit-swap.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Outfit Swap",
+        "negativePrompt": "",
+        "acceptsReferenceImages": {
+          "min": 2,
+          "max": 2,
+          "slotLabels": [
+            "Your photo",
+            "Photo of the outfit"
+          ]
+        },
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "outfit-vending",
+      "name": "Outfit Vending",
+      "description": "The clothes you are wearing, displayed item by item inside a lit vending machine.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/outfit-vending.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Outfit Vending",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "packshot",
+      "name": "Packshot",
+      "description": "The closing frame of an ad: your product centered on a clean gradient with room for a tagline.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/packshot.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Packshot",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "paint-app",
+      "name": "Paint App",
+      "description": "Your photo redrawn in a 1990s computer paint program.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/paint-app.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Paint App",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "photodump",
+      "name": "Photodump",
+      "description": "Four photos of you from one photo, in four scenes of an aesthetic, like a feed photo dump, in one run (FLUX 3 Image Klein).",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/photodump.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Photodump",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_text_1": {
+            "kind": "text",
+            "multiline": true,
+            "default": "",
+            "label": "Aesthetic"
+          },
+          "ff_text_2": {
+            "kind": "text",
+            "multiline": true,
+            "default": "",
+            "label": "Aesthetic"
+          },
+          "ff_text_3": {
+            "kind": "text",
+            "multiline": true,
+            "default": "",
+            "label": "Aesthetic"
+          },
+          "ff_steps_4": {
+            "min": 8,
+            "max": 30,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          },
+          "ff_steps_5": {
+            "min": 8,
+            "max": 30,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          },
+          "ff_steps_6": {
+            "min": 8,
+            "max": 30,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          },
+          "ff_steps_7": {
+            "min": 8,
+            "max": 30,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_text_1": "",
+        "ff_text_2": "",
+        "ff_text_3": "",
+        "ff_steps_4": 16,
+        "ff_steps_5": 16,
+        "ff_steps_6": 16,
+        "ff_steps_7": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "pixel-game",
+      "name": "Pixel Game",
+      "description": "Your scene redrawn as 16-bit pixel art with a game HUD.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/pixel-game.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Pixel Game",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "plushie",
+      "name": "Plushie",
+      "description": "The subject of your photo remade as a soft plush toy.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/plushie.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Plushie",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "poster",
+      "name": "Poster",
+      "description": "Turns a product photo into a printed advertising poster with your headline (FLUX 3 Image Klein).",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/poster.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Poster",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "product-shot",
+      "name": "Product Shot",
+      "description": "Turns a plain photo of a product into a styled product shot: pedestal, splash, beach and more.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/product-shot.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Product Shot",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance",
+      "description": "You as a Renaissance oil painting in a gilded museum frame.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/renaissance.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Renaissance",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "render-3d",
+      "name": "3D Render",
+      "description": "A stylized 3D render of your photo: clay-like materials, soft studio light.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/render-3d.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "3D Render",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "sketch-to-real",
+      "name": "Sketch to Real",
+      "description": "Turns a sketch into a photorealistic photo of the same scene.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/sketch-to-real.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Sketch to Real",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "skin-enhancer",
+      "name": "Skin Enhancer",
+      "description": "A beauty-editor retouch: even tone, natural pores kept, no plastic smoothing.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/skin-enhancer.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Skin Enhancer",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "style-snap",
+      "name": "Style Snap",
+      "description": "You in a complete new outfit: streetwear, business, gala, athleisure, 70s or monochrome.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/style-snap.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Style Snap",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "try-on",
+      "name": "Virtual Try-On",
+      "description": "Try a garment on your own photo: same pose, same background, new clothes.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/try-on.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Virtual Try-On",
+        "negativePrompt": "",
+        "acceptsReferenceImages": {
+          "min": 2,
+          "max": 2,
+          "slotLabels": [
+            "Your photo",
+            "Garment photo"
+          ]
+        },
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "ugc-shot",
+      "name": "UGC Shot",
+      "description": "A casual phone photo of a hand holding your product, like a social media post.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/ugc-shot.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "UGC Shot",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    },
+    {
+      "id": "victory-card",
+      "name": "Victory Card",
+      "description": "Your face on a playing card in a winning poker hand.",
+      "template": "plain",
+      "enabled": true,
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/victory-card.json",
+        "template": "plain",
+        "promptOptional": true,
+        "displayModel": "Victory Card",
+        "negativePrompt": "",
+        "requiresImage": true,
+        "controls": {
+          "ff_steps_1": {
+            "min": 8,
+            "max": 32,
+            "step": 1,
+            "default": 16,
+            "label": "Steps"
+          }
+        },
+        "ff_steps_1": 16,
+        "reclaimVramBeforeSampling": false,
+        "reclaimVramBeforeDecode": false,
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 16,
+          "sizeGB": 11.02
+        },
+        "extraModels": [
+          {
+            "dir": "diffusion_models",
+            "filename": "flux3-image-klein-int8-convrot.safetensors",
+            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+          },
+          {
+            "dir": "text_encoders",
+            "filename": "qwen3vl_4b_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors"
+          },
+          {
+            "dir": "vae",
+            "filename": "flux2-vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors"
+          }
+        ],
+        "sizes": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
+        },
+        "checksums": {
+          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
+          "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
+        }
+      }
+    }
+  ]
+}
