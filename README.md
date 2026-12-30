@@ -23,6 +23,7 @@ Freefield Studio then appears under **PLUGINS** in the left rail. You don't need
 
 - **112 workflows** converted from Freefield, for images, video, effects, camera moves, music and sound, and upscaling.
 - **Lite versions** of most of them, for graphics cards with less memory.
+- **Preset Store:** it can also use 29 presets from the SimpliGen Preset Store.
 
 The models are separate downloads, and some are large. Some, including the LTX-2.5 models, need you to accept their licence on Hugging Face first.
 

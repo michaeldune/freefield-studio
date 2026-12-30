@@ -36,7 +36,7 @@
   "18:3": {
     "class_type": "VAELoader",
     "inputs": {
-      "vae_name": "flux2-vae_small.safetensors"
+      "vae_name": "flux2-vae.safetensors"
     },
     "_meta": {
       "title": "Load VAE"

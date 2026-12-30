@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "ff-image-flux3",
   "name": "Freefield Image (FLUX 3 Klein)",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "Freefield / Magnavex",
   "description": "Converted Freefield workflows for Freefield Image (FLUX 3 Klein).",
   "presets": [
@@ -66,8 +66,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -81,12 +81,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -129,8 +129,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -144,12 +144,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -192,8 +192,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -207,12 +207,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -255,8 +255,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -270,12 +270,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -318,8 +318,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -333,12 +333,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -381,8 +381,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -396,12 +396,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -444,8 +444,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -459,12 +459,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -507,8 +507,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -522,12 +522,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -602,8 +602,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -617,12 +617,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -672,8 +672,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -687,12 +687,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -750,8 +750,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -765,12 +765,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -813,8 +813,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -828,12 +828,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -876,8 +876,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -891,12 +891,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -939,8 +939,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -954,12 +954,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -1025,8 +1025,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -1040,12 +1040,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -1088,8 +1088,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -1103,12 +1103,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -1151,8 +1151,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -1166,12 +1166,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -1262,8 +1262,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -1277,12 +1277,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -1332,8 +1332,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -1352,13 +1352,13 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556,
           "https://huggingface.co/Comfy-Org/mediapipe/resolve/f787efc1ad99492ec7d5b6564c0dd6c48d84ee49/detection/mediapipe_face_fp32.safetensors": 5423900
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5",
           "https://huggingface.co/Comfy-Org/mediapipe/resolve/f787efc1ad99492ec7d5b6564c0dd6c48d84ee49/detection/mediapipe_face_fp32.safetensors": "a98c4806081d40eba35102a0f6dc0000c2e1388b72cf24e691703d0605bd888a"
@@ -1409,8 +1409,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -1424,12 +1424,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -1472,8 +1472,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -1487,12 +1487,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -1535,8 +1535,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -1550,12 +1550,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -1598,8 +1598,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -1613,12 +1613,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -1661,8 +1661,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -1676,12 +1676,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -1724,8 +1724,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -1739,12 +1739,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -1787,8 +1787,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -1802,12 +1802,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -1850,8 +1850,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -1865,12 +1865,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -1913,8 +1913,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -1928,12 +1928,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -1976,8 +1976,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -1991,12 +1991,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -2046,8 +2046,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -2061,12 +2061,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -2109,8 +2109,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -2124,12 +2124,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -2172,8 +2172,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -2187,12 +2187,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -2235,8 +2235,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -2250,12 +2250,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -2298,8 +2298,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -2313,12 +2313,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -2361,8 +2361,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -2376,12 +2376,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -2424,8 +2424,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -2439,12 +2439,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -2510,8 +2510,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -2525,12 +2525,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -2573,8 +2573,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -2588,12 +2588,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -2668,8 +2668,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -2683,12 +2683,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -2731,8 +2731,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -2746,12 +2746,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -2801,8 +2801,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -2816,12 +2816,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -2871,8 +2871,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -2886,12 +2886,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -2934,8 +2934,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -2949,12 +2949,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -2997,8 +2997,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -3012,12 +3012,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -3060,8 +3060,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -3075,12 +3075,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -3168,8 +3168,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -3183,12 +3183,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -3231,8 +3231,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -3246,12 +3246,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -3294,8 +3294,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -3309,12 +3309,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -3357,8 +3357,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -3372,12 +3372,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -3420,8 +3420,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -3435,12 +3435,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -3483,8 +3483,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -3498,12 +3498,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -3546,8 +3546,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -3561,12 +3561,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -3609,8 +3609,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -3624,12 +3624,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -3672,8 +3672,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -3687,12 +3687,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -3735,8 +3735,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -3750,12 +3750,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -3805,8 +3805,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -3820,12 +3820,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -3868,8 +3868,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -3883,12 +3883,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }
@@ -3931,8 +3931,8 @@
         "extraModels": [
           {
             "dir": "diffusion_models",
-            "filename": "flux3-image-klein-int8-convrot.safetensors",
-            "url": "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors"
+            "filename": "flux3_image_klein_sd_int8_convrot.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors"
           },
           {
             "dir": "text_encoders",
@@ -3946,12 +3946,12 @@
           }
         ],
         "sizes": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": 5827874779,
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": 5827874779,
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": 4858559240,
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": 336213556
         },
         "checksums": {
-          "https://huggingface.co/mosche-brain/FLUX.3-image-klein-int8-convrot/resolve/345c34613290d655ec25961f00f9bf92857e614d/flux3-image-klein-int8-convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
+          "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors": "847d8933548afd93df4af2cac2498e70891bf28d9dae06d695f536992e168fe2",
           "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/resolve/8c99a01a583c409a02b302105d59aa8337b506c4/text_encoders/qwen3vl_4b_int8_convrot.safetensors": "32de113cbf8282b02cbff0794b637b9d6676da09314a1db5a30bcea9bf4ee01c",
           "https://huggingface.co/Comfy-Org/flux2-dev/resolve/ed33133cd56476eac818c0943b6f9419b3e4a3a1/split_files/vae/flux2-vae.safetensors": "d64f3a68e1cc4f9f4e29b6e0da38a0204fe9a49f2d4053f0ec1fa1ca02f9c4b5"
         }

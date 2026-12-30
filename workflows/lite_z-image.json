@@ -117,7 +117,7 @@
   "57:30": {
     "class_type": "CLIPLoader",
     "inputs": {
-      "clip_name": "qwen_3_4b_fp4_mixed.safetensors",
+      "clip_name": "qwen_3_4b.safetensors",
       "type": "lumina2",
       "device": "default"
     },

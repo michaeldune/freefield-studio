@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "ff-upscale-lite",
   "name": "Freefield Enhance Lite (SeedVR2 NVFP4)",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "Freefield / Magnavex",
   "description": "Converted Freefield workflows for Freefield Enhance Lite (SeedVR2 NVFP4).",
   "presets": [

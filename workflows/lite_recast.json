@@ -110,7 +110,7 @@
   "213:7": {
     "class_type": "VAELoader",
     "inputs": {
-      "vae_name": "Wan2_1_VAE_bf16.safetensors"
+      "vae_name": "wan_2.1_vae.safetensors"
     },
     "_meta": {
       "title": "Load VAE"
