@@ -1,8 +1,8 @@
 # Third-Party Notices & Model License Attribution
 
-**Freefield Studio** (`freefield-studio`) is an **independent community adaptation** of the open-source [Freefield](https://github.com/neuregex/freefield) application for [SimpliGen](https://www.simpligen.io/).
+**Freefield Studio** (`freefield-studio`, `v1.1.1`) is an **independent community adaptation** of the open-source [Freefield](https://github.com/neuregex/freefield) application for [SimpliGen](https://www.simpligen.io/).
 
-No AI model weights or LoRA weights are bundled inside the Freefield Studio plugin archive (`dist/simpligen-plugin.zip`) or source archive. Models are downloaded directly by SimpliGen from their verified upstream repositories only when explicitly installed by the user. Each model retains its own license and terms of use.
+No AI model weights, LoRA weights, API keys, or authentication tokens are bundled inside the Freefield Studio plugin archive (`dist/Freefield-Studio-v1.1.1.zip` / `dist/simpligen-plugin.zip`) or source archive. Models are downloaded directly by SimpliGen from their verified upstream repositories only when explicitly installed by the user. Each model retains its own license, redistribution rules, and access terms.
 
 ---
 
@@ -43,63 +43,65 @@ Both typefaces are bundled locally in `assets/fonts/` under the **SIL Open Font 
 
 ## 3. Model & LoRA License Disclosures
 
-> **Important:** Users are solely responsible for reviewing and complying with the individual license of every model or LoRA they choose to install and run through SimpliGen. Pay special attention to **Community**, **Research-Only / Non-Commercial**, **Gated**, and **Unclear** licenses flagged below.
+> **Important:** Users are solely responsible for reviewing and complying with the individual license of every model or LoRA they choose to install and run through SimpliGen. Pay special attention to **Gated**, **Community**, **Research-Only / Non-Commercial**, and **Unclear** licenses flagged below. Freefield Studio does not bypass gated repository access or authentication requirements.
 
 ### 3.1 Research-Only / Non-Commercial Models (Restricted Commercial Use)
 
-| Model / Repository | Used By | License / Restriction |
-|---|---|---|
-| `Cseti/LTX2.3-22B_IC-LoRA-Cameraman_v2` | `camera-copy` | **Research only, non-commercial** (see Hugging Face model card). Do not use outputs for commercial purposes without separate permission. |
+| Model / Repository | Source Type | Used By | License / Restriction |
+|---|---|---|---|
+| `Cseti/LTX2.3-22B_IC-LoRA-Cameraman_v2` | Community LoRA | `camera-copy` | **Research only, non-commercial** (see Hugging Face model card). Do not use outputs for commercial purposes without separate permission. |
 
-### 3.2 Gated Repositories (Require License Acceptance)
+### 3.2 Gated Repositories (Require Upstream License Acceptance & Authentication)
 
-| Model / Repository | Used By | Notes |
-|---|---|---|
-| `black-forest-labs/flux-3-image-klein-comfy` | FLUX 3 Lite (`nvfp4`) apps | **Gated on Hugging Face** under the **FLUX Kommunity License**. Standard FLUX 3 INT8 pack uses the verified ungated mirror `mosche-brain/FLUX.3-image-klein-int8-convrot` (byte-identical SHA-256) and `Comfy-Org/flux2-dev` for `flux2-vae.safetensors`. For gated NVFP4 files, accept the upstream license or reuse weights already installed in SimpliGen. |
-| `Lightricks/LTX-2.5` | LTX-2.5 Standard & Lite video apps | **Gated on Hugging Face** under the **LTX-2.x Community License**. Requires license acceptance on Hugging Face or reusing already-installed weights in SimpliGen. Lite quantized transformer uses `neuregex/LTX-2.5-w4a8-comfy` (still subject to LTX-2.x Community License). |
-| `Lightricks/LTX-2.5-22b-IC-LoRA-Clean-Plate`, `...-Day-To-Night`, `...-Water-Simulation`, `...-Ingredients` | `vfx-clean-plate`, `vfx-day-to-night`, `vfx-water`, `genjutsu` (currently **Unsupported / Excluded**) | **Gated on Hugging Face** under **LTX-2.x Community License**. Excluded from installable preset packs in v1.0.0 because unauthenticated SHA-256 verification is unavailable via public Hugging Face APIs. |
+| Model / Repository | Source Type | Model Filenames & Authentication Requirements | Used By | License & Access Notes |
+|---|---|---|---|---|
+| `black-forest-labs/flux-3-image-klein-comfy` | **Official Repository** (Black Forest Labs) | `diffusion_models/flux3_image_klein_sd_int8_convrot.safetensors` (`5.83 GB`, SHA-256 `847d8933…`), `diffusion_models/flux3-image-klein-nvfp4.safetensors` (`5.28 GB`, SHA-256 `15d421e2…`), `text_encoders/qwen3vl_4b_int8_convrot.safetensors` (`4.86 GB`, SHA-256 `32de113c…`). **Requires Hugging Face license acceptance and a read-only Hugging Face token** in SimpliGen Settings when downloading directly from Hugging Face. | FLUX 3 Image Klein Standard (`INT8 ConvRot`) & Lite (`NVFP4`) apps (`create-image`, `edit`, `expand-image`, `cinema-studio`, 54+ image templates, plus 9 FLUX 3-backed video apps) | **Gated on Hugging Face** (`gated: auto`) under the **FLUX Kommunity License**. If you already have FLUX 3 installed via SimpliGen's Preset Store (`flux3-klein-pack` / `flux3-klein-nvfp4-pack`) or from Freefield Studio v1.0.0 (`flux3-image-klein-int8-convrot.safetensors`, byte-identical SHA-256 `847d8933…`), Freefield Studio v1.1.1 reuses your local weights automatically with zero download. Companion VAE `flux2-vae.safetensors` is downloaded from ungated official repack `Comfy-Org/flux2-dev`. |
+| `Lightricks/LTX-2.5` | **Official Repository** (Lightricks) | `diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors` (`21.50 GB`), `text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors` (`15.37 GB`), `vae/ltx-2.5-video-vae-conv-bf16.safetensors` (`1.45 GB`), `vae/ltx-2.5-audio-vae-bf16.safetensors` (`0.36 GB`), `latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors` (`1.00 GB`). **Requires Hugging Face license acceptance and a read-only Hugging Face token** when downloading directly. | LTX-2.5 Standard & Lite video apps (`video`, `video-t2v`, `cinema-video`, `transitions`, `morph`, `speak`, `talking`, `camera-copy`, `mixed-media`, video templates) | **Gated on Hugging Face** under the **LTX-2.x Community License**. Reuse already-installed weights from SimpliGen's `ltx-2.5-video-pack` with zero download when installed. Lite `w4a8` quantized transformer/encoder come from community quantization `neuregex/LTX-2.5-w4a8-comfy` (still subject to LTX-2.x Community License; companion VAEs and spatial upscaler still originate from `Lightricks/LTX-2.5`). |
+| `Lightricks/LTX-2.5-22b-IC-LoRA-Clean-Plate`, `...-Day-To-Night`, `...-Water-Simulation`, `...-Ingredients` | **Official Repositories** (Lightricks) | Gated IC-LoRA weights without unauthenticated SHA-256 verification | `vfx-clean-plate`, `vfx-day-to-night`, `vfx-water`, `genjutsu` (**Unsupported / Excluded**) | **Gated on Hugging Face** under **LTX-2.x Community License**. Excluded from installable preset packs because unauthenticated SHA-256 verification is unavailable via public Hugging Face APIs. |
 
-### 3.3 Community & Custom-Term Model Licenses
+### 3.3 Community & Custom-Term Model Licenses (Official vs. Community Sources)
 
-| Model Family / Repository | Used By | License |
-|---|---|---|
-| `black-forest-labs/flux-3-image-klein-comfy`, `mosche-brain/FLUX.3-image-klein-int8-convrot`, `Comfy-Org/flux2-dev` | `create-image`, `cinema-studio`, `edit`, `inpaint`, `character`, `character-3`, `moodboard`, `photodump`, `product-shot`, `morph`, `mixed-media`, 50+ template apps | FLUX Kommunity License (and FLUX.2 dev / non-commercial / community terms per repository model card) |
-| `Lightricks/LTX-2.5`, `Lightricks/LTX-2.3-22b-IC-LoRA-Union-Control`, `neuregex/LTX-2.5-w4a8-comfy` | `video`, `video-t2v`, `cinema-video`, `transitions`, `morph`, `mixed-media`, `speak`, `talking`, `camera-copy`, video templates | LTX-2.x Community License |
-| `Comfy-Org/Krea-2` | `styles`, `style-reference` | Krea 2 Community License |
-| `Comfy-Org/MiniMax-H3` | `h3-video`, `h3-photo`, `extend-video` | MiniMax H3 Community License |
-| `Comfy-Org/MiniMax-Music-3`, `neuregex/MiniMax-Music-3-w4a8-comfy` | `music` | MiniMax-Music3 Community License |
-| `Comfy-Org/stable-audio-3` | `sfx` | Stable Audio Community License |
-| `Comfy-Org/sam3.1` | `recast` | SAM License (Meta Segment Anything License) |
-| `elix3r/LTX-2.3-22b-AV-LoRA-talking-head` | `talking` | OpenRAIL |
+| Model Family / Repository | Source Type | Authentication | Used By | License |
+|---|---|---|---|---|
+| `black-forest-labs/flux-3-image-klein-comfy` | **Official Repository** | Gated HF (license + token required) | `create-image`, `cinema-studio`, `edit`, `expand-image`, `inpaint`, `character`, `character-3`, `moodboard`, `photodump`, `product-shot`, `morph`, `mixed-media`, 50+ template apps | FLUX Kommunity License |
+| `Comfy-Org/flux2-dev` (`split_files/vae/flux2-vae.safetensors`) | **Official Comfy-Org Repack** | Public / No token | FLUX 3 & MOSS-Image VAE | FLUX.2 dev / Non-Commercial Community License (per repo card) |
+| `Lightricks/LTX-2.5`, `Lightricks/LTX-2.3-22b-IC-LoRA-Union-Control` | **Official Repositories** | `LTX-2.5`: Gated HF; `Union-Control`: Public | `video`, `video-t2v`, `cinema-video`, `transitions`, `morph`, `mixed-media`, `speak`, `talking`, `camera-copy`, video templates | LTX-2.x Community License |
+| `neuregex/LTX-2.5-w4a8-comfy` | Community Quantization (Freefield author) | Public / No token | LTX-2.5 Lite (`w4a8`) video workflows | LTX-2.x Community License (inherited from upstream weights) |
+| `Comfy-Org/Krea-2` (`krea2_turbo_nvfp4.safetensors` @ commit `66f1fa57…`, `krea2_turbo_int8_convrot.safetensors`, `qwen3vl_4b_fp8_scaled.safetensors`, `qwen_image_vae.safetensors`, 10 style LoRAs) | **Official Comfy-Org Repack** | **Public / No token required** (optional Civitai alternative `models/3064058` has identical SHA-256 `5394fca4…` and requires a Civitai token) | `styles`, `style-reference` | Krea 2 Community License (v1.0.0 HF commit `588feaf9…` SHA-256 `61527003…` is also supported read-only for in-place upgrade reuse) |
+| `Comfy-Org/MiniMax-H3` | **Official Comfy-Org Repack** | Public / No token | `h3-video`, `h3-photo`, `extend-video` | MiniMax H3 Community License |
+| `Comfy-Org/MiniMax-Music-3` | **Official Comfy-Org Repack** | Public / No token | `music` | MiniMax-Music3 Community License |
+| `neuregex/MiniMax-Music-3-w4a8-comfy` | Community Quantization (Freefield author) | Public / No token | `music` (Lite `w4a8`) | MiniMax-Music3 Community License (inherited) |
+| `Comfy-Org/stable-audio-3` | **Official Comfy-Org Repack** | Public / No token | `sfx` | Stable Audio Community License |
+| `Comfy-Org/sam3.1` | **Official Comfy-Org Repack** | Public / No token | `recast` | SAM License (Meta Segment Anything License) |
+| `elix3r/LTX-2.3-22b-AV-LoRA-talking-head` | Community LoRA | Public / No token | `talking` | OpenRAIL |
 
-### 3.4 Unclear / Unstated License (Excluded in v1.0.0)
+### 3.4 Unclear / Unstated License (Excluded)
 
-| Model / Repository | Upstream App | Status & Note |
-|---|---|---|
-| `lightx2v/Minimax-h3-Turbo` | `reshoot` (**Unsupported / Excluded**) | No explicit license stated on the Hugging Face model card (its companion code repo `ModelTC/Minimax-H3-Turbo` is Apache-2.0). Excluded along with `reshoot`. |
+| Model / Repository | Source Type | Upstream App | Status & Note |
+|---|---|---|---|
+| `lightx2v/Minimax-h3-Turbo` | Community / Third-Party | `reshoot` (**Unsupported / Excluded**) | No explicit license stated on the Hugging Face model card (its companion code repo `ModelTC/Minimax-H3-Turbo` is Apache-2.0). Excluded along with `reshoot`. |
 
-### 3.5 Permissive Open-Source Models & LoRAs (Apache-2.0 / MIT)
+### 3.5 Permissive Open-Source Models & LoRAs (Apache-2.0 / MIT — All Public / No Token Required)
 
-| Repository | Used By | License |
-|---|---|---|
-| `Comfy-Org/z_image_turbo` | `z-image` | Apache-2.0 |
-| `Comfy-Org/MOSS-Image` | `moss-image` | Apache-2.0 |
-| `Comfy-Org/Qwen-Image-Edit_ComfyUI`, `Comfy-Org/Qwen-Image_ComfyUI` | `relight`, `angles`, `shots`, `zooms`, `whats-next` | Apache-2.0 |
-| `Comfy-Org/gemma-4` | LTX-2.5 text encoder | Apache-2.0 (see Gemma / Comfy-Org repo card) |
-| `Comfy-Org/Qwen3.5` | `sfx` text encoder | Apache-2.0 |
-| `Comfy-Org/SeedVR2` | `upscale`, `upscale-video` | Apache-2.0 |
-| `Comfy-Org/Wan_2.1_ComfyUI_repackaged`, `Kijai/WanVideo_comfy`, `neuregex/Wan2.1-I2V-14B-480P-w4a8-comfy` | `effects`, `bullet-time-*`, `recast` | Apache-2.0 |
-| `Comfy-Org/Wan_2.2_ComfyUI_Repackaged`, `neuregex/Wan2.2-Fun-A14B-Camera-w4a8-comfy` | `camera-moves` | Apache-2.0 |
-| `Comfy-Org/Wan-Animate-2`, `neuregex/Wan-Animate-2-w4a8-comfy` | `motion-transfer` | Apache-2.0 |
-| `Comfy-Org/mediapipe` | `face-swap` | Apache-2.0 |
-| `Comfy-Org/frame_interpolation` (FILM, Google Research) | `smooth` | Apache-2.0 |
-| `Comfy-Org/BiRefNet` | `remove-bg`, `video-remove-bg` | MIT |
-| `Comfy-Org/MoGe` | `depth-map` | MIT |
-| `Comfy-Org/SCAIL-2` | `recast` | MIT |
-| `lovis93/next-scene-qwen-image-lora-2509` | `whats-next` | MIT |
-| `dx8152/Qwen-Edit-2509-Multiple-angles` | `angles`, `shots`, `zooms` | Apache-2.0 |
-| `lightx2v/Qwen-Image-Lightning` | `relight`, `angles`, `shots`, `zooms`, `whats-next` | Apache-2.0 |
-| `joyfox/LTX-2.3-Transition-LORA` | `transitions`, `morph`, `chameleon`, `cloud-surf`, `roller-coaster`, `volcano-ad` | Apache-2.0 |
-| `joyfox/Wan2.1-BulletTime-LoRA`, `joyfox/WAN2.1-I2V-480P-Falling_US_dollars` | `effects`, `bullet-time-*` | Apache-2.0 |
-| `ostris/wan21_i2v_dolly_zoom_lora`, `lvfengchun/wan21_i2v_boiling_point` | `effects` | Apache-2.0 |
-| `Remade-AI/*` (20 effect LoRAs: `360-Orbit`, `Arc_shot`, `Cakeify`, `Car-chase`, `Crane-down`, `Crane_over_the_head`, `Crane_up`, `Crash-zoom-in`, `Crush`, `Deflate`, `Electrify`, `Explode`, `Hero-run`, `Inflate`, `Laughing`, `Puppy`, `Rotate`, `Squish`, `angry-face`, `crying`) | `effects` | Apache-2.0 |
+| Repository | Source Type | Used By | License |
+|---|---|---|---|
+| `Comfy-Org/z_image_turbo` | Official Comfy-Org Repack | `z-image` | Apache-2.0 |
+| `Comfy-Org/MOSS-Image` | Official Comfy-Org Repack | `moss-image` | Apache-2.0 |
+| `Comfy-Org/Qwen-Image-Edit_ComfyUI`, `Comfy-Org/Qwen-Image_ComfyUI` | Official Comfy-Org Repacks | `relight`, `angles`, `shots`, `zooms`, `whats-next` | Apache-2.0 |
+| `Comfy-Org/gemma-4` | Official Comfy-Org Repack | LTX-2.5 text encoder | Apache-2.0 (see Gemma / Comfy-Org repo card) |
+| `Comfy-Org/Qwen3.5` | Official Comfy-Org Repack | `sfx` text encoder | Apache-2.0 |
+| `Comfy-Org/SeedVR2` | Official Comfy-Org Repack | `upscale`, `upscale-video` | Apache-2.0 |
+| `Comfy-Org/Wan_2.1_ComfyUI_repackaged`, `Comfy-Org/Wan_2.2_ComfyUI_Repackaged`, `Comfy-Org/Wan-Animate-2` | Official Comfy-Org Repacks | `effects`, `bullet-time-*`, `recast`, `camera-moves`, `motion-transfer` | Apache-2.0 |
+| `Kijai/WanVideo_comfy`, `neuregex/Wan2.1-I2V-14B-480P-w4a8-comfy`, `neuregex/Wan2.2-Fun-A14B-Camera-w4a8-comfy`, `neuregex/Wan-Animate-2-w4a8-comfy` | Community Repacks / Quantizations | `effects`, `bullet-time-*`, `camera-moves`, `motion-transfer` | Apache-2.0 |
+| `Comfy-Org/mediapipe` | Official Comfy-Org Repack | `face-swap` | Apache-2.0 |
+| `Comfy-Org/frame_interpolation` (FILM, Google Research) | Official Comfy-Org Repack | `smooth` | Apache-2.0 |
+| `Comfy-Org/BiRefNet` | Official Comfy-Org Repack | `remove-bg`, `video-remove-bg` | MIT |
+| `Comfy-Org/MoGe` | Official Comfy-Org Repack | `depth-map` | MIT |
+| `Comfy-Org/SCAIL-2` | Official Comfy-Org Repack | `recast` | MIT |
+| `lovis93/next-scene-qwen-image-lora-2509` | Community LoRA | `whats-next` | MIT |
+| `dx8152/Qwen-Edit-2509-Multiple-angles` | Community LoRA | `angles`, `shots`, `zooms` | Apache-2.0 |
+| `lightx2v/Qwen-Image-Lightning` | Community LoRA | `relight`, `angles`, `shots`, `zooms`, `whats-next` | Apache-2.0 |
+| `joyfox/LTX-2.3-Transition-LORA` | Community LoRA | `transitions`, `morph`, `chameleon`, `cloud-surf`, `roller-coaster`, `volcano-ad` | Apache-2.0 |
+| `joyfox/Wan2.1-BulletTime-LoRA`, `joyfox/WAN2.1-I2V-480P-Falling_US_dollars` | Community LoRAs | `effects`, `bullet-time-*` | Apache-2.0 |
+| `ostris/wan21_i2v_dolly_zoom_lora`, `lvfengchun/wan21_i2v_boiling_point` | Community LoRAs | `effects` | Apache-2.0 |
+| `Remade-AI/*` (20 effect LoRAs: `360-Orbit`, `Arc_shot`, `Cakeify`, `Car-chase`, `Crane-down`, `Crane_over_the_head`, `Crane_up`, `Crash-zoom-in`, `Crush`, `Deflate`, `Electrify`, `Explode`, `Hero-run`, `Inflate`, `Laughing`, `Puppy`, `Rotate`, `Squish`, `angry-face`, `crying`) | Community LoRAs | `effects` | Apache-2.0 |

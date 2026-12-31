@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "ff-video-h3",
   "name": "Freefield Video (MiniMax H3)",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "author": "Freefield / Magnavex",
   "description": "Converted Freefield workflows for Freefield Video (MiniMax H3).",
   "presets": [
